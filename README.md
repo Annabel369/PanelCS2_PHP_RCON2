@@ -174,23 +174,23 @@ Edite o arquivo  com suas credenciais MySQL:
 2️⃣ Ative o Registro de Usuários
 No mesmo arquivo, defina:
 
-mysql -u root -p
+	mysql -u root -p
 
-CREATE DATABASE cs2_panel CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+	CREATE DATABASE cs2_panel CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 
-CREATE USER 'seu_usuario'@'localhost' IDENTIFIED BY 'sua_senha';
-GRANT ALL PRIVILEGES ON cs2_panel.* TO 'seu_usuario'@'localhost';
-FLUSH PRIVILEGES;
+	CREATE USER 'seu_usuario'@'localhost' IDENTIFIED BY 'sua_senha';
+	GRANT ALL PRIVILEGES ON cs2_panel.* TO 'seu_usuario'@'localhost';
+	FLUSH PRIVILEGES;
 
-USE cs2_panel;
+	USE cs2_panel;
 
-CREATE TABLE users (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    username VARCHAR(50) NOT NULL UNIQUE,
-    email VARCHAR(100) NOT NULL UNIQUE,
-    password VARCHAR(255) NOT NULL,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
+	CREATE TABLE users (
+   	 id INT AUTO_INCREMENT PRIMARY KEY,
+  	  username VARCHAR(50) NOT NULL UNIQUE,
+  	  email VARCHAR(100) NOT NULL UNIQUE,
+  	  password VARCHAR(255) NOT NULL,
+  	  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+	);
 
 
 
