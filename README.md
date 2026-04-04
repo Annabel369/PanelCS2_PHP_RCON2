@@ -226,10 +226,13 @@ Control Panel for CS2 Servers
 
 <img width="1911" height="636" alt="image" src="https://github.com/user-attachments/assets/0bf3690d-7c6a-4f8a-b459-12c389c4ac2f" />
 
-C:\Python313\python.exe
-C:\Apache24\htdocs\Counter-Strike_agent\app.py
+	C:\Python313\python.exe
 
-C:\steamcmd
+	C:\Apache24\htdocs\Counter-Strike_agent\app.py
+
+	exemplo:
+	C:\Users\<seu_usuario>\AppData\Local\Microsoft\WindowsApps\python.exe
+	C:\steamcmd
 
 C:\cs2-ds\game\csgo
 
