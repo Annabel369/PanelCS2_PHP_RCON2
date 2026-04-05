@@ -5,10 +5,12 @@
 
     python app.py
 
-🛠️ CS2 Control Panel — Tutorial de Instalação e Uso
+Dica para o GitHub: Basta o usuário colocar esses dois arquivos na mesma pasta e dar dois cliques no .bat. O banco de dados e todas as tabelas para o plugin e para o site serão criados instantaneamente! 🛠️🚀
+
+# 🛠️ CS2 Control Panel — Tutorial de Instalação e Uso
 Este projeto é um painel leve e seguro para gerenciar servidores Counter-Strike 2 (CS2) via RCON. Ele inclui autenticação de usuários, controle de registro e uma interface amigável para enviar comandos ao servidor.
 
-#🚀 Caminhos de instalação
+# 🚀 Caminhos de instalação
 
 		C:\Python313\python.exe C:\Apache24\htdocs\Counter-Strike_agent\app.py
 		C:\steamcmd
