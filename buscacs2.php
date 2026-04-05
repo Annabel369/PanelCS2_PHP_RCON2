@@ -1,11 +1,12 @@
 <?php
-require_once 'rcon.php';
+require_once 'rcon2.php';
+require_once 'db_connect.php';
 
 // Configurações do servidor RCON
-$host = '100.114.210.67';
-$port = 27515;
-$password = 'GZPWA3PyZ7zonPf';
-$timeout = 3;
+$host = $cs2_rcon_host;
+$port = $cs2_rcon_port;
+$password = $cs2_rcon_password;
+$timeout = $rcon_timeout;
 
 echo "<h3>🔍 Iniciando conexão RCON com debug...</h3>";
 

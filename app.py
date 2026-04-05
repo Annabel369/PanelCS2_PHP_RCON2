@@ -122,5 +122,30 @@ def update_server():
         logging.error(f"Erro na atualização: {e}")
         return jsonify({'success': False, 'error': str(e)}), 500
 
+@app.route('/console_log', methods=['GET'])
+def console_log():
+    # O CS2 normalmente joga o console.log no metamod ou na pasta raiz do csgo dependendo da versão/Source2
+    log_files = [
+        r'C:\cs2-ds\game\csgo\addons\metamod\console.log',
+        r'C:\cs2-ds\game\csgo\console.log',
+        r'C:\cs2-ds\console.log'
+    ]
+    log_file = None
+    for lf in log_files:
+        if os.path.exists(lf):
+            log_file = lf
+            break
+            
+    if not log_file:
+        return jsonify({'success': False, 'error': 'Arquivo de log não encontrado. Aguarde a inicialização completa do servidor.'})
+    
+    try:
+        with open(log_file, 'r', encoding='utf-8', errors='replace') as f:
+            lines = f.readlines()
+            last_lines = lines[-150:]  # Retorna as últimas 150 linhas
+            return jsonify({'success': True, 'lines': [line.strip() for line in last_lines]})
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)})
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=AGENT_PORT)

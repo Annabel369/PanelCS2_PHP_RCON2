@@ -6,160 +6,300 @@ if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
     exit;
 }
 
-require_once 'rcon2.php';
-
-$cs2_rcon_host = '100.114.210.67';
-$cs2_rcon_port = 27018;
-$cs2_rcon_password = 'GZPWA3PyZ7zonPf';
-$rcon_timeout = 3;
-
-$agent_url = "http://localhost:5000";
-$output_message = "Nenhum comando executado ainda.";
-
-function callPythonAgent($endpoint, $method = 'GET', $data = []) {
-    global $agent_url;
-    $url = $agent_url . $endpoint;
-    $options = [
-        'http' => [
-            'method' => $method,
-            'header' => 'Content-type: application/json',
-            'content' => json_encode($data),
-            'ignore_errors' => true
-        ]
-    ];
-    $context = stream_context_create($options);
-    $result = @file_get_contents($url, false, $context);
-
-    if ($result === FALSE) {
-        return ['success' => false, 'error' => 'Falha na conexão com o agente Python.'];
-    }
-
-    $response_data = json_decode($result, true);
-    if (json_last_error() !== JSON_ERROR_NONE) {
-        return ['success' => false, 'error' => 'Resposta inválida do agente.'];
-    }
-    return $response_data;
-}
-
-if ($_SERVER["REQUEST_METHOD"] === "POST") {
-    $action = $_POST["cs2_command_action"] ?? null;
-
-    switch ($action) {
-        case "start":
-            $response = callPythonAgent('/start_server', 'POST');
-            $output_message = $response['success']
-                ? "✅ <span style='color: lime;'>Servidor iniciado com sucesso!</span>"
-                : "❌ <span style='color: red;'>Erro ao iniciar: " . ($response['error'] ?? 'desconhecido') . "</span>";
-            break;
-
-        case "stop":
-            $response = callPythonAgent('/stop_server', 'POST');
-            $output_message = $response['success']
-                ? "🛑 <span style='color: red;'>Servidor parado com sucesso!</span>"
-                : "❌ <span style='color: red;'>Erro ao parar: " . ($response['error'] ?? 'desconhecido') . "</span>";
-            break;
-
-        case "status":
-            $response = callPythonAgent('/server_status', 'GET');
-            if ($response['success']) {
-                $status = ($response['is_running'] ?? false)
-                    ? "<span style='color: lime;'>✔ Rodando</span>"
-                    : "<span style='color: red;'>✘ Parado</span>";
-                $ram_usage = $response['ram_usage'] ?? 'N/A';
-                $output_message = "📊 <strong>Status do Servidor:</strong><br>• {$status}<br>• Uso de RAM: {$ram_usage}";
-            } else {
-                $output_message = "❌ <span style='color: red;'>Erro ao obter status: " . ($response['error'] ?? 'desconhecido') . "</span>";
-            }
-            break;
-
-        case "update":
-            $output_message = "⏳ Atualizando servidor...<br><em>Aguarde enquanto o SteamCMD executa a atualização.</em>";
-            flush();
-            ob_flush();
-            $response = callPythonAgent('/update_server', 'POST');
-            if ($response['success']) {
-                $output_message = "✅ <strong>Atualização concluída:</strong><br><pre style='color: #ccc; background: #111; padding: 10px; border-radius: 5px;'>" . htmlspecialchars(implode("\n", $response['output'])) . "</pre>";
-            } else {
-                $output_message = "❌ <span style='color: red;'>Erro na atualização: " . htmlspecialchars($response['error'] ?? 'desconhecido') . "</span>";
-            }
-            break;
-
-        case "rcon":
-            $command = $_POST["rcon_command_input"] ?? '';
-            if (!empty($command)) {
-                $rcon = new Rcon($cs2_rcon_host, $cs2_rcon_port, $cs2_rcon_password, $rcon_timeout);
-                if ($rcon->connect()) {
-                    $response_rcon = $rcon->send_command($command);
-                    if ($response_rcon !== false) {
-                        $clean_response = trim(str_replace("\x01", '', $response_rcon));
-                        $icon = stripos($command, 'status') !== false ? '📊' :
-                                (stripos($clean_response, 'sucesso') !== false ? '✅' :
-                                (stripos($clean_response, 'uso:') !== false || stripos($clean_response, 'erro') !== false ? '❌' : 'ℹ️'));
-                        $output_message = "{$icon} Comando RCON enviado: `{$command}`<br>Resposta:<br><pre>" . htmlspecialchars($clean_response) . "</pre>";
-                    } else {
-                        $output_message = "❌ <span style='color: red;'>Erro ao enviar comando: " . htmlspecialchars($rcon->get_response()) . "</span>";
-                    }
-                    $rcon->disconnect();
-                } else {
-                    $output_message = "❌ <span style='color: red;'>Falha ao conectar ao RCON.</span>";
-                }
-            } else {
-                $output_message = "⚠️ Por favor, digite um comando RCON.";
-            }
-            break;
-    }
-}
+require_once 'db_connect.php';
+$output_message = "Pronto para receber comandos.";
 ?>
 
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
-    <title>Gerenciar Counter-Strike 2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Unificado - Counter-Strike 2</title>
     <link rel="icon" href="./favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <style>
-        body { font-family: Arial, sans-serif; background-color: #222; color: #fff; text-align: center; padding: 20px; }
-        .container { max-width: 700px; margin: auto; background: #333; padding: 20px; border-radius: 8px; box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4); }
-        h2 { color: #e58715; }
-        .output { background: #111; padding: 15px; border-radius: 5px; min-height: 100px; max-height: 300px; overflow-y: auto; white-space: pre-wrap; word-wrap: break-word; margin-top: 15px; text-align: left; }
-        input[type="text"], button { font-size: 1em; padding: 12px 15px; margin-top: 10px; border-radius: 5px; border: none; }
-        input[type="text"] { width: 100%; background: #2a2a2a; color: #eee; border: 1px solid #555; }
-        button { background: #e48716; color: #222; cursor: pointer; width: 100%; font-weight: bold; text-transform: uppercase; }
-        button:hover { background: #e59f49; transform: translateY(-2px); }
-        .imagem-container img { width: 80%; max-width: 250px; border-radius: 8px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5); }
+        :root { --primary-orange: #e67e22; --hover-orange: #d35400; --bg-dark: #1a1a1a; --card-bg: #2d2d2d; --input-bg: #1a1a1a; --text-color: #e0e0e0; }
+        
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg-dark); color: var(--text-color); text-align: center; padding: 20px; margin: 0; }
+        .container { max-width: 900px; margin: auto; background: var(--card-bg); padding: 25px; border-radius: 12px; box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.5); }
+        
+        h2 { color: #f39c12; margin-bottom: 20px; font-weight: 300; text-transform: uppercase; letter-spacing: 2px; }
+        h3 { color: #bdc3c7; font-size: 1.1em; margin-top: 25px; border-bottom: 1px solid #444; padding-bottom: 8px; text-align: left; display: flex; align-items: center; gap: 10px; }
+        
+        .output { background: #000; padding: 15px; border-radius: 8px; min-height: 50px; max-height: 250px; overflow-y: auto; white-space: pre-wrap; word-wrap: break-word; margin-top: 15px; text-align: left; border: 1px solid #333; font-family: 'Consolas', monospace; font-size: 0.9em; }
+        
+        .btn-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 15px; }
+        
+        button { background: var(--primary-orange); color: #fff; cursor: pointer; border-radius: 6px; border: none; padding: 10px 15px; font-size: 0.85em; font-weight: 600; text-transform: uppercase; transition: all 0.2s ease; width: 100%; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+        button:hover { background: var(--hover-orange); transform: translateY(-1px); }
+        button:active { transform: translateY(1px); }
+        
+        .btn-admin { background: #2980b9; }
+        .btn-admin:hover { background: #1f6391; }
+        
+        .btn-connect { background: #27ae60; margin-top: 20px; padding: 15px; font-size: 1em; }
+        
+        input[type="text"], select { width: 100%; background: var(--input-bg); color: #fff; border: 1px solid #444; padding: 12px; border-radius: 6px; box-sizing: border-box; margin-top: 5px; font-size: 0.9em; }
+        
+        .imagem-container { margin-bottom: 20px; }
+        .imagem-container img { width: 100%; max-width: 180px; border-radius: 10px; filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5)); }
+        
+        #live-console { background: #000; color: #2ecc71; font-size: 0.8em; border: 1px solid #27ae60; height: 300px; max-height: 400px; }
+        
+        .logout-btn { position: absolute; top: 20px; right: 20px; width: auto; background: #c0392b; padding: 8px 15px; }
+        
+        /* Settings Box */
+        .settings-box { background: #383838; padding: 15px; border-radius: 8px; margin-bottom: 20px; text-align: left; display: none; border: 1px dashed #555; }
+        .toggle-btn-small { background: #444; margin-bottom: 15px; width: auto; padding: 8px 15px; font-size: 0.75em; display: inline-block; }
+        
+        /* Data Tables Section */
+        .tab-container { display: flex; gap: 5px; margin-top: 15px; overflow-x: auto; padding-bottom: 10px; }
+        .tab-button { background: #333; color: #aaa; padding: 8px 15px; border-radius: 6px 6px 0 0; width: auto; text-transform: none; font-size: 0.8em; box-shadow: none; border-bottom: 2px solid transparent; }
+        .tab-button:hover { background: #444; }
+        .tab-button.active { background: #444; color: var(--primary-orange); border-bottom-color: var(--primary-orange); }
+        
+        .data-table-container { background: #222; border-radius: 0 0 8px 8px; border: 1px solid #444; padding: 15px; text-align: left; min-height: 200px; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.85em; margin-bottom: 10px; }
+        th { background: #333; color: var(--primary-orange); text-align: left; padding: 12px; border-bottom: 2px solid #444; }
+        td { padding: 12px; border-bottom: 1px solid #333; color: #ccc; }
+        tr:hover { background: #2a2a2a; }
+        
+        .pagination { display: flex; justify-content: center; gap: 5px; margin-top: 15px; }
+        .pagination-link { padding: 5px 10px; background: #333; border-radius: 4px; color: #fff; text-decoration: none; font-size: 0.8em; }
+        .pagination-link.active { background: var(--primary-orange); }
+        
+        .status-badge { padding: 3px 8px; border-radius: 4px; font-size: 0.75em; font-weight: bold; }
+        .badge-active { background: #c0392b; color: #fff; }
+        .badge-inactive { background: #27ae60; color: #fff; }
+        
+        hr { border: 0; border-top: 1px solid #444; margin: 30px 0; }
     </style>
 </head>
 <body>
-    <div style="text-align: right;"><button onclick="window.location.href='logout.php'" style="width: auto;">Sair</button></div>
+    <button class="logout-btn" onclick="window.location.href='logout.php'">Sair</button>
 
-    <div class="imagem-container"><img src="Counter-Strike 2 - W.png" alt="Counter-Strike 2"></div>
-
-    <div class="container">
-        <h2>Gerenciar Counter-Strike 2</h2>
-        <form method="POST">
-            <div><button type="submit" name="cs2_command_action" value="start">Iniciar Servidor</button></div>
-            <div><button type="submit" name="cs2_command_action" value="stop">Parar Servidor</button></div>
-            <div><button type="submit" name="cs2_command_action" value="status">Ver Status</button></div>
-            <div><button type="submit" name="cs2_command_action" value="update">Atualizar Servidor</button></div>
-        </form>
-
-        <hr style="border-color:#555; margin: 20px 0;">
-
-        <h3>Comando RCON</h3>
-        <form method="POST">
-            <input type="text" name="rcon_command_input" placeholder="Ex: status">
-            <button type="submit" name="cs2_command_action" value="rcon">Executar Comando RCON</button>
-        </form>
-
-        <a href="steam://connect/<?php echo $cs2_rcon_host . ':' . $cs2_rcon_port; ?>">
-            <button type="button">Entrar no servidor</button>
-        </a>
-
-        <div class="output"><?php echo $output_message; ?></div>
+    <div class="imagem-container">
+        <img src="Counter-Strike 2 - W.png" alt="Counter-Strike 2">
     </div>
 
-    <footer style="margin-top: 40px; font-size: 0.85em; color: #666;">
-        © 2025 — Criado por Amauri Bueno dos Santos com apoio da Copilot. Código limpo, servidor afiado.
+    <div class="container">
+        <h2>Paine Unificado CS2</h2>
+
+        <div style="text-align: left;">
+            <button class="toggle-btn-small" onclick="toggleSection('settings-box')"><i class="fas fa-cog"></i> Configurações Base</button>
+        </div>
+        
+        <div id="settings-box" class="settings-box">
+            <h3 style="margin-top:0;"><i class="fas fa-sliders-h"></i> Ajustes de Inicialização</h3>
+            <label>Token Steam (GSLT) - <a href="https://steamcommunity.com/dev/managegameservers" target="_blank" style="color:#f39c12;">Gerar App ID 730</a></label>
+            <input type="text" id="set_steam_token" placeholder="Token da Steam">
+            
+            <label>Hostname (Nome do Servidor)</label>
+            <input type="text" id="set_server_name" placeholder="Ex: [Brasil] Meu Servidor">
+            
+            <label>Mapa Inicial</label>
+            <select id="set_start_map">
+                <option value="de_anubis">Anubis</option>
+                <option value="de_dust2">Dust 2</option>
+                <option value="de_mirage">Mirage</option>
+                <option value="de_inferno">Inferno</option>
+                <option value="de_nuke">Nuke</option>
+                <option value="de_vertigo">Vertigo</option>
+                <option value="de_ancient">Ancient</option>
+            </select>
+            
+            <button type="button" style="margin-top:15px; background:#27ae60;" onclick="saveSettings()">Salvar no arquivo</button>
+        </div>
+
+        <h3><i class="fas fa-power-off"></i> Controle de Instância</h3>
+        <div class="btn-grid">
+            <button type="button" onclick="sendCommand('start')">Ligar</button>
+            <button type="button" onclick="sendCommand('stop')">Desligar</button>
+            <button type="button" onclick="sendCommand('status')">Status</button>
+            <button type="button" onclick="sendCommand('update')">Atualizar</button>
+        </div>
+
+        <h3><i class="fas fa-user-shield"></i> Comandos Rápidos Admin</h3>
+        <div class="btn-grid">
+            <button type="button" class="btn-admin" onclick="sendCommand('reload_admins')">Recarregar Lista</button>
+            <button type="button" class="btn-admin" onclick="sendCommand('show_plugins')">Ver Plugins</button>
+            <button type="button" class="btn-admin" onclick="sendCommand('show_admins')">Admins Online</button>
+        </div>
+
+        <hr>
+
+        <h3><i class="fas fa-terminal"></i> Console Interativo</h3>
+        <input type="text" id="rcon_command_input" placeholder="Comando RCON (Ex: sv_cheats 1)...">
+        <button type="button" style="margin-top:10px;" onclick="sendCommand('rcon')">Enviar Comando</button>
+
+        <a href="steam://connect/<?php echo $cs2_rcon_host . ':' . $cs2_rcon_port; ?>" style="text-decoration: none;">
+            <button type="button" class="btn-connect">🎮 ENTRAR NO JOGO (IP: <?php echo $cs2_rcon_host; ?>)</button>
+        </a>
+
+        <div class="output" id="command-result"><?php echo $output_message; ?></div>
+
+        <hr>
+
+        <h3><i class="fas fa-database"></i> Gestão de Dados (Database)</h3>
+        <div class="tab-container">
+            <button class="tab-button active" onclick="switchDataTab('admins', this)">Admins</button>
+            <button class="tab-button" onclick="switchDataTab('bans', this)">Banimentos</button>
+            <button class="tab-button" onclick="switchDataTab('ip_bans', this)">IP Bans</button>
+            <button class="tab-button" onclick="switchDataTab('mutes', this)">Silenciados</button>
+        </div>
+        <div class="data-table-container">
+            <div id="data-table-render">Carregando dados...</div>
+            <div id="data-pagination" class="pagination"></div>
+        </div>
+
+        <hr>
+        <h3><i class="fas fa-scroll"></i> Log em Tempo Real</h3>
+        <div id="live-console" class="output">Aguardando dados do servidor...</div>
+    </div>
+
+    <footer style="margin-top: 40px; font-size: 0.8em; color: #444;">
+        © 2025 — Desenvolvido para Amauri Bueno dos Santos. Sistema de Monitoramento Avançado.
     </footer>
+
+    <script>
+        let currentDataType = 'admins';
+
+        function toggleSection(id) {
+            const box = document.getElementById(id);
+            box.style.display = box.style.display === 'block' ? 'none' : 'block';
+            if (id === 'settings-box' && box.style.display === 'block') loadSettings();
+        }
+
+        // Settings Logic
+        function loadSettings() {
+            fetch('api.php', { method: 'POST', body: new URLSearchParams({'cs2_command_action': 'get_settings'}) })
+            .then(r => r.json()).then(data => {
+                document.getElementById('set_steam_token').value = data.steam_token || '';
+                document.getElementById('set_server_name').value = data.server_name || '';
+                document.getElementById('set_start_map').value = data.start_map || 'de_anubis';
+            });
+        }
+
+        function saveSettings() {
+            const res = document.getElementById('command-result');
+            const fd = new FormData();
+            fd.append('cs2_command_action', 'save_settings');
+            fd.append('steam_token', document.getElementById('set_steam_token').value);
+            fd.append('server_name', document.getElementById('set_server_name').value);
+            fd.append('start_map', document.getElementById('set_start_map').value);
+            fetch('api.php', { method: 'POST', body: fd }).then(r => r.json()).then(data => {
+                res.innerHTML = data.message;
+                toggleSection('settings-box');
+            });
+        }
+
+        // Server Commands
+        function sendCommand(action) {
+            const res = document.getElementById('command-result');
+            const inp = document.getElementById('rcon_command_input');
+            const cmd = inp ? inp.value : '';
+            res.innerHTML = "⏳ Processando...";
+            const fd = new FormData();
+            fd.append('cs2_command_action', action);
+            if (action === 'rcon') {
+                if (!cmd) { res.innerHTML = "⚠️ Digite um comando."; return; }
+                fd.append('rcon_command_input', cmd);
+            }
+            fetch('api.php', { method: 'POST', body: fd }).then(r => r.json()).then(data => {
+                res.innerHTML = data.message;
+                if (action === 'rcon' && data.success) inp.value = '';
+            });
+        }
+
+        // Real-time Console
+        function updateConsole() {
+            fetch('get_console.php').then(r => r.json()).then(data => {
+                const con = document.getElementById('live-console');
+                if (data.success && data.lines) {
+                    const txt = data.lines.join('\n');
+                    if (con.innerText !== txt) { con.innerText = txt; con.scrollTop = con.scrollHeight; }
+                }
+            });
+        }
+
+        // Data Tables Logic
+        async function switchDataTab(type, btn) {
+            currentDataType = type;
+            document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            loadData(type, 1);
+        }
+
+        async function loadData(type, page = 1) {
+            const renderArea = document.getElementById('data-table-render');
+            const paginationArea = document.getElementById('data-pagination');
+            renderArea.innerHTML = "⏳ Carregando...";
+            
+            try {
+                const response = await fetch(`api.php?type=${type}&page=${page}`);
+                const result = await response.json();
+                renderTable(result.data, type);
+                renderPagination(result.total_count, page, type);
+            } catch (e) {
+                renderArea.innerHTML = "❌ Erro ao carregar dados.";
+            }
+        }
+
+        function renderTable(data, type) {
+            const area = document.getElementById('data-table-render');
+            if (!data || data.length === 0) {
+                area.innerHTML = "ℹ️ Nenhum registro encontrado.";
+                return;
+            }
+
+            let html = `<table><thead><tr>`;
+            if (type === 'admins') {
+                html += `<th>Nome</th><th>SteamID</th><th>Perm</th><th>Nível</th><th>Desde</th>`;
+            } else if (type === 'bans' || type === 'mutes') {
+                html += `<th>Status</th><th>SteamID</th><th>Razão</th><th>Data</th>`;
+            } else if (type === 'ip_bans') {
+                html += `<th>Status</th><th>IP</th><th>Razão</th><th>Data</th>`;
+            }
+            html += `</tr></thead><tbody>`;
+
+            data.forEach(item => {
+                html += `<tr>`;
+                if (type === 'admins') {
+                    html += `<td>${item.name}</td><td>${item.steamid}</td><td>${item.permission}</td><td>${item.level}</td><td>${item.granted_at}</td>`;
+                } else if (type === 'bans') {
+                    const active = !item.unbanned;
+                    html += `<td><span class="status-badge ${active?'badge-active':'badge-inactive'}">${active?'BANIDO':'LIVRE'}</span></td><td>${item.steamid}</td><td>${item.reason}</td><td>${item.timestamp}</td>`;
+                } else if (type === 'mutes') {
+                    const active = !item.unmuted;
+                    html += `<td><span class="status-badge ${active?'badge-active':'badge-inactive'}">${active?'MUDO':'ATIVO'}</span></td><td>${item.steamid}</td><td>${item.reason}</td><td>${item.timestamp}</td>`;
+                } else if (type === 'ip_bans') {
+                    const active = !item.unbanned;
+                    html += `<td><span class="status-badge ${active?'badge-active':'badge-inactive'}">${active?'BANIDO':'LIVRE'}</span></td><td>${item.ip_address}</td><td>${item.reason}</td><td>${item.timestamp}</td>`;
+                }
+                html += `</tr>`;
+            });
+            html += `</tbody></table>`;
+            area.innerHTML = html;
+        }
+
+        function renderPagination(total, current, type) {
+            const area = document.getElementById('data-pagination');
+            const pages = Math.ceil(total / 10);
+            area.innerHTML = "";
+            for (let i = 1; i <= pages; i++) {
+                const a = document.createElement('a');
+                a.className = `pagination-link ${i === current ? 'active' : ''}`;
+                a.href = "#";
+                a.textContent = i;
+                a.onclick = (e) => { e.preventDefault(); loadData(type, i); };
+                area.appendChild(a);
+            }
+        }
+        
+        setInterval(updateConsole, 2500);
+        updateConsole();
+        loadData('admins', 1); // Carga inicial
+    </script>
 </body>
 </html>

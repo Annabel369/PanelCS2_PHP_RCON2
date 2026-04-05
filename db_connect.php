@@ -12,7 +12,7 @@ $charset = 'utf8mb4';
 // ----------------
 
 // server Rcon config 
-$cs2_rcon_host = '100.114.210.67';
+$cs2_rcon_host = '26.43.61.19';
 $cs2_rcon_port = 27018;
 $cs2_rcon_password = 'GZPWA3PyZ7zonPf';
 $rcon_timeout = 3;

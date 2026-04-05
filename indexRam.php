@@ -8,11 +8,7 @@ if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
     exit;
 }
 require_once 'rcon2.php';
-
-$cs2_rcon_host = '100.114.210.67';
-$cs2_rcon_port = 27018;
-$cs2_rcon_password = 'GZPWA3PyZ7zonPf';
-$rcon_timeout = 3;
+require_once 'db_connect.php';
 
 $output_message = "Nenhum comando executado ainda.";
 

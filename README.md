@@ -5,12 +5,10 @@
 
     python app.py
 
-Dica para o GitHub: Basta o usuário colocar esses dois arquivos na mesma pasta e dar dois cliques no .bat. O banco de dados e todas as tabelas para o plugin e para o site serão criados instantaneamente! 🛠️🚀
-
-# 🛠️ CS2 Control Panel — Tutorial de Instalação e Uso
+🛠️ CS2 Control Panel — Tutorial de Instalação e Uso
 Este projeto é um painel leve e seguro para gerenciar servidores Counter-Strike 2 (CS2) via RCON. Ele inclui autenticação de usuários, controle de registro e uma interface amigável para enviar comandos ao servidor.
 
-# 🚀 Caminhos de instalação
+#🚀 Caminhos de instalação
 
 		C:\Python313\python.exe C:\Apache24\htdocs\Counter-Strike_agent\app.py
 		C:\steamcmd
@@ -176,26 +174,6 @@ Edite o arquivo  com suas credenciais MySQL:
 2️⃣ Ative o Registro de Usuários
 No mesmo arquivo, defina:
 
-	mysql -u root -p
-
-	CREATE DATABASE cs2_panel CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-
-	CREATE USER 'seu_usuario'@'localhost' IDENTIFIED BY 'sua_senha';
-	GRANT ALL PRIVILEGES ON cs2_panel.* TO 'seu_usuario'@'localhost';
-	FLUSH PRIVILEGES;
-
-	USE cs2_panel;
-
-	CREATE TABLE users (
-   	 id INT AUTO_INCREMENT PRIMARY KEY,
-  	  username VARCHAR(50) NOT NULL UNIQUE,
-  	  email VARCHAR(100) NOT NULL UNIQUE,
-  	  password VARCHAR(255) NOT NULL,
-  	  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-	);
-
-
-
 
 3️⃣ Acesse o Painel
 Abra o navegador e acesse:
@@ -228,13 +206,10 @@ Control Panel for CS2 Servers
 
 <img width="1911" height="636" alt="image" src="https://github.com/user-attachments/assets/0bf3690d-7c6a-4f8a-b459-12c389c4ac2f" />
 
-	C:\Python313\python.exe
+C:\Python313\python.exe
+C:\Apache24\htdocs\Counter-Strike_agent\app.py
 
-	C:\Apache24\htdocs\Counter-Strike_agent\app.py
-
-	exemplo:
-	C:\Users\<seu_usuario>\AppData\Local\Microsoft\WindowsApps\python.exe
-	C:\steamcmd
+C:\steamcmd
 
 C:\cs2-ds\game\csgo
 
