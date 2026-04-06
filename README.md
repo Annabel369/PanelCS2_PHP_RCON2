@@ -5,11 +5,7 @@
 
     python app.py
 
-
-
-
-		
-# 🛠️ CS2 Control Panel — Tutorial de Instalação e Uso
+🛠️ CS2 Control Panel — Tutorial de Instalação e Uso
 Este projeto é um painel leve e seguro para gerenciar servidores Counter-Strike 2 (CS2) via RCON. Ele inclui autenticação de usuários, controle de registro e uma interface amigável para enviar comandos ao servidor.
 
 #🚀 Caminhos de instalação
@@ -22,14 +18,6 @@ Este projeto é um painel leve e seguro para gerenciar servidores Counter-Strike
 
 
 mariadb mariadb-11.3.2-winx64.msi https://mariadb.org/download/
-
-
- Basta o usuário colocar esses dois arquivos na mesma pasta e dar dois cliques no .bat. O banco de dados e todas as tabelas para o plugin e para o site serão criados instantaneamente! 🛠️🚀
- 
-		C:\Apache24\htdocs\Counter-Strike_agent\setup_tools\
-
-<img width="1554" height="894" alt="image" src="https://github.com/user-attachments/assets/7678e287-eda7-4204-a14d-8e0452be253b" />
-		
 
 PhP php-8.4.12-Win32-vc15-x64.zip https://php.watch/versions/8.4/releases/8.4.12
 

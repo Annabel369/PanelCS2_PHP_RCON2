@@ -1,0 +1,1561 @@
+2026-04-06 14:02:55 - INFO - Iniciando SteamCMD (Validação e Atualização)...
+2026-04-06 14:02:56 - INFO - SteamCMD: Steam Console Client (c) Valve Corporation - version 1773426366
+2026-04-06 14:02:56 - INFO - SteamCMD: -- type 'quit' to exit --
+2026-04-06 14:04:38 - INFO - SteamCMD: Loading Steam API...OK
+2026-04-06 14:04:38 - INFO - SteamCMD: Connecting anonymously to Steam Public...OK
+2026-04-06 14:04:38 - INFO - SteamCMD: Waiting for client config...OK
+2026-04-06 14:04:38 - INFO - SteamCMD: Waiting for user info...OK
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 1.04 (650347261 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 1.53 (962040631 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 2.97 (1867469907 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 4.41 (2773381076 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 5.92 (3721902377 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 7.40 (4650781964 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 8.86 (5564086937 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 10.18 (6396896516 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 11.69 (7345840886 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 13.16 (8265906800 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 14.24 (8944325445 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 15.72 (9877376294 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 17.17 (10785465559 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 18.57 (11664299610 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 20.02 (12578168500 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 21.50 (13509313607 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 22.98 (14434632063 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 24.45 (15357695861 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 25.67 (16127769446 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 27.12 (17038960876 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 28.42 (17851903676 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 29.87 (18765142161 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 31.28 (19653582163 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 32.76 (20578907266 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 34.20 (21486656564 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 35.54 (22329553213 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 36.97 (23227391700 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 38.44 (24148828267 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 39.86 (25038347277 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 41.31 (25953243632 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 42.77 (26867330655 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 44.22 (27778796873 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 45.47 (28564317159 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 46.82 (29414486000 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 48.33 (30361108125 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 49.81 (31289476802 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 51.12 (32111890149 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 52.41 (32923293594 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 53.88 (33847154714 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 55.36 (34780427372 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 56.64 (35582262075 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 57.91 (36382312191 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 59.40 (37315193293 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 60.84 (38220871876 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 62.32 (39151902802 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 63.82 (40094940267 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 65.26 (40996743124 / 62822170633)
+2026-04-06 14:04:38 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 66.63 (41858458721 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 68.11 (42790193441 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 69.59 (43721000940 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 71.08 (44652154705 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 72.57 (45588032748 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 74.06 (46524327228 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 75.53 (47446891288 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 76.95 (48338849514 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 78.41 (49259896945 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 79.91 (50203671525 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 81.43 (51153155519 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 82.84 (52040084194 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 84.19 (52888211640 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 85.16 (53497940810 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 86.57 (54385832382 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 87.92 (55231389251 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 89.30 (56102838863 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 90.68 (56966717308 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 92.15 (57889583338 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 93.63 (58820142807 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 95.11 (59748088921 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 96.57 (60668333429 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 97.82 (61450140076 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x5) verifying install, progress: 99.30 (62380801033 / 62822170633)
+2026-04-06 14:05:24 - INFO - SteamCMD: Update state (0x0) unknown, progress: 0.00 (0 / 0)
+2026-04-06 14:05:24 - INFO - SteamCMD: Success! App '730' fully installed.
+2026-04-06 14:05:24 - INFO - SteamCMD: Unloading Steam API...OK
+2026-04-06 14:05:24 - INFO - SteamCMD: Redirecting stderr to 'C:\steamcmd\logs\stderr.txt'
+2026-04-06 14:05:24 - INFO - SteamCMD: Logging directory: 'C:\steamcmd/logs'
+2026-04-06 14:05:24 - INFO - SteamCMD: [  0%] Verificando se hÃ¡ atualizaÃ§Ãµes...
+2026-04-06 14:05:24 - INFO - SteamCMD: [----] Verificando a instalaÃ§Ã£o...
+2026-04-06 14:05:24 - INFO - SteamCMD finalizado. Verificando Metamod...
+2026-04-06 14:05:24 - INFO - Injetando Metamod no gameinfo.gi...
+2026-04-06 14:05:24 - INFO - Metamod configurado com sucesso!
+2026-04-06 14:05:24 - INFO - === PROCESSO CONCLUÍDO COM SUCESSO ===
+2026-04-06 14:06:36 - INFO - Encerrando processo PID 6684...
+2026-04-06 14:06:38 - INFO - Servidor parado com sucesso.
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 14:39:17 ---
+04/06 14:28:28 1030.812500 UNEXPECTED LONG FRAME DETECTED: 102.88ms elapsed, 0.07ms sim time, 1 ticks, 65972..65972.
+04/06 14:28:28 1030.921875 UNEXPECTED LONG FRAME DETECTED: 19.35ms elapsed, 0.19ms sim time, 7 ticks, 65973..65979.
+04/06 14:28:42 1044.375000 UNEXPECTED LONG FRAME DETECTED: 23.32ms elapsed, 0.48ms sim time, 1 ticks, 66840..66840.
+04/06 14:28:50 1053.109375 UNEXPECTED LONG FRAME DETECTED: 35.01ms elapsed, 0.04ms sim time, 1 ticks, 67399..67399.
+04/06 14:29:04 1066.281250 UNEXPECTED LONG FRAME DETECTED: 54.71ms elapsed, 0.14ms sim time, 1 ticks, 68242..68242.
+04/06 14:29:48 1110.390625 UNEXPECTED LONG FRAME DETECTED: 88.25ms elapsed, 0.07ms sim time, 1 ticks, 71065..71065.
+04/06 14:29:59 1121.375000 UNEXPECTED LONG FRAME DETECTED: 33.50ms elapsed, 0.05ms sim time, 1 ticks, 71768..71768.
+04/06 14:29:59 1121.406250 UNEXPECTED LONG FRAME DETECTED: 59.51ms elapsed, 0.08ms sim time, 2 ticks, 71769..71770.
+04/06 14:30:11 1133.171875 UNEXPECTED LONG FRAME DETECTED: 64.39ms elapsed, 0.08ms sim time, 1 ticks, 72523..72523.
+04/06 14:30:21 1143.546875 UNEXPECTED LONG FRAME DETECTED: 22.81ms elapsed, 0.05ms sim time, 1 ticks, 73187..73187.
+04/06 14:30:21 1143.562500 UNEXPECTED LONG FRAME DETECTED: 56.07ms elapsed, 0.06ms sim time, 1 ticks, 73188..73188.
+04/06 14:30:21 1143.625000 UNEXPECTED LONG FRAME DETECTED: 19.26ms elapsed, 0.07ms sim time, 4 ticks, 73189..73192.
+04/06 14:30:27 1149.953125 UNEXPECTED LONG FRAME DETECTED: 94.50ms elapsed, 0.07ms sim time, 1 ticks, 73597..73597.
+04/06 14:30:27 1150.109375 UNEXPECTED LONG FRAME DETECTED: 20.71ms elapsed, 0.05ms sim time, 1 ticks, 73607..73607.
+04/06 14:30:44 1166.671875 UNEXPECTED LONG FRAME DETECTED: 153.68ms elapsed, 0.07ms sim time, 1 ticks, 74667..74667.
+04/06 14:30:44 1166.765625 UNEXPECTED LONG FRAME DETECTED: 36.81ms elapsed, 0.09ms sim time, 6 ticks, 74668..74673.
+04/06 14:30:44 1166.953125 UNEXPECTED LONG FRAME DETECTED: 94.20ms elapsed, 0.15ms sim time, 1 ticks, 74685..74685.
+04/06 14:30:44 1167.046875 UNEXPECTED LONG FRAME DETECTED: 24.17ms elapsed, 0.11ms sim time, 6 ticks, 74686..74691.
+04/06 14:30:48 1170.984375 UNEXPECTED LONG FRAME DETECTED: 21.89ms elapsed, 0.22ms sim time, 1 ticks, 74943..74943.
+04/06 14:30:49 1171.156250 UNEXPECTED LONG FRAME DETECTED: 20.69ms elapsed, 0.04ms sim time, 1 ticks, 74954..74954.
+04/06 14:30:49 1171.171875 UNEXPECTED LONG FRAME DETECTED: 65.60ms elapsed, 0.06ms sim time, 1 ticks, 74955..74955.
+04/06 14:30:49 1171.250000 UNEXPECTED LONG FRAME DETECTED: 22.70ms elapsed, 0.08ms sim time, 5 ticks, 74956..74960.
+04/06 14:30:52 1174.625000 UNEXPECTED LONG FRAME DETECTED: 25.95ms elapsed, 0.05ms sim time, 1 ticks, 75176..75176.
+04/06 14:30:59 1181.500000 UNEXPECTED LONG FRAME DETECTED: 56.68ms elapsed, 0.08ms sim time, 1 ticks, 75616..75616.
+04/06 14:31:04 1186.437500 UNEXPECTED LONG FRAME DETECTED: 67.53ms elapsed, 0.08ms sim time, 1 ticks, 75932..75932.
+04/06 14:31:13 [SteamNetSockets] Certificate expires in 47h40m at 1775668272 (current time 1775496672), will renew in 45h40m
+04/06 14:31:17 1199.093750 UNEXPECTED LONG FRAME DETECTED: 33.24ms elapsed, 0.06ms sim time, 1 ticks, 76742..76742.
+04/06 14:31:17 1199.140625 UNEXPECTED LONG FRAME DETECTED: 54.28ms elapsed, 0.07ms sim time, 3 ticks, 76743..76745.
+04/06 14:31:21 1203.250000 UNEXPECTED LONG FRAME DETECTED: 20.82ms elapsed, 0.05ms sim time, 1 ticks, 77008..77008.
+04/06 14:31:21 1203.265625 UNEXPECTED LONG FRAME DETECTED: 76.14ms elapsed, 0.06ms sim time, 1 ticks, 77009..77009.
+04/06 14:31:29 1211.468750 UNEXPECTED LONG FRAME DETECTED: 67.52ms elapsed, 0.06ms sim time, 1 ticks, 77534..77534.
+04/06 14:31:30 1212.203125 UNEXPECTED LONG FRAME DETECTED: 34.12ms elapsed, 0.05ms sim time, 1 ticks, 77581..77581.
+04/06 14:31:30 1212.234375 UNEXPECTED LONG FRAME DETECTED: 48.28ms elapsed, 0.07ms sim time, 2 ticks, 77582..77583.
+04/06 14:31:30 1213.015625 UNEXPECTED LONG FRAME DETECTED: 47.72ms elapsed, 0.08ms sim time, 1 ticks, 77633..77633.
+04/06 14:31:30 1213.062500 UNEXPECTED LONG FRAME DETECTED: 42.82ms elapsed, 0.09ms sim time, 3 ticks, 77634..77636.
+04/06 14:31:48 1230.390625 UNEXPECTED LONG FRAME DETECTED: 26.56ms elapsed, 0.06ms sim time, 1 ticks, 78745..78745.
+04/06 14:31:48 1230.406250 UNEXPECTED LONG FRAME DETECTED: 62.47ms elapsed, 0.06ms sim time, 1 ticks, 78746..78746.
+04/06 14:31:48 1230.468750 UNEXPECTED LONG FRAME DETECTED: 19.35ms elapsed, 0.09ms sim time, 4 ticks, 78747..78750.
+04/06 14:31:54 1237.015625 UNEXPECTED LONG FRAME DETECTED: 83.14ms elapsed, 0.08ms sim time, 1 ticks, 79169..79169.
+04/06 14:32:03 1245.515625 UNEXPECTED LONG FRAME DETECTED: 90.81ms elapsed, 0.10ms sim time, 1 ticks, 79713..79713.
+04/06 14:32:12 1255.062500 UNEXPECTED LONG FRAME DETECTED: 34.46ms elapsed, 0.05ms sim time, 1 ticks, 80324..80324.
+04/06 14:32:12 1255.093750 UNEXPECTED LONG FRAME DETECTED: 48.38ms elapsed, 0.09ms sim time, 2 ticks, 80325..80326.
+04/06 14:32:20 1262.421875 UNEXPECTED LONG FRAME DETECTED: 58.85ms elapsed, 0.09ms sim time, 1 ticks, 80795..80795.
+04/06 14:32:30 1272.546875 UNEXPECTED LONG FRAME DETECTED: 40.92ms elapsed, 0.05ms sim time, 1 ticks, 81443..81443.
+04/06 14:32:30 1272.578125 UNEXPECTED LONG FRAME DETECTED: 32.33ms elapsed, 0.09ms sim time, 2 ticks, 81444..81445.
+04/06 14:32:30 1272.609375 UNEXPECTED LONG FRAME DETECTED: 19.50ms elapsed, 0.04ms sim time, 2 ticks, 81446..81447.
+04/06 14:32:32 1275.031250 UNEXPECTED LONG FRAME DETECTED: 32.19ms elapsed, 0.07ms sim time, 1 ticks, 81602..81602.
+04/06 14:32:41 1284.000000 UNEXPECTED LONG FRAME DETECTED: 60.88ms elapsed, 0.06ms sim time, 1 ticks, 82176..82176.
+04/06 14:32:41 1284.046875 UNEXPECTED LONG FRAME DETECTED: 20.52ms elapsed, 0.14ms sim time, 3 ticks, 82177..82179.
+04/06 14:32:58 1300.578125 UNEXPECTED LONG FRAME DETECTED: 19.89ms elapsed, 0.05ms sim time, 1 ticks, 83237..83237.
+04/06 14:32:58 1300.609375 UNEXPECTED LONG FRAME DETECTED: 60.03ms elapsed, 0.06ms sim time, 2 ticks, 83238..83239.
+04/06 14:33:00 1303.062500 UNEXPECTED LONG FRAME DETECTED: 46.04ms elapsed, 0.05ms sim time, 1 ticks, 83396..83396.
+04/06 14:33:00 1303.109375 UNEXPECTED LONG FRAME DETECTED: 44.38ms elapsed, 0.11ms sim time, 3 ticks, 83397..83399.
+04/06 14:33:07 1309.859375 UNEXPECTED LONG FRAME DETECTED: 80.49ms elapsed, 0.09ms sim time, 2 ticks, 83830..83831.
+04/06 14:33:10 1312.703125 UNEXPECTED LONG FRAME DETECTED: 60.63ms elapsed, 0.07ms sim time, 1 ticks, 84013..84013.
+04/06 14:33:29 1331.703125 UNEXPECTED LONG FRAME DETECTED: 50.78ms elapsed, 0.05ms sim time, 1 ticks, 85229..85229.
+04/06 14:33:29 1331.750000 UNEXPECTED LONG FRAME DETECTED: 93.19ms elapsed, 0.08ms sim time, 3 ticks, 85230..85232.
+04/06 14:33:52 1354.171875 UNEXPECTED LONG FRAME DETECTED: 61.76ms elapsed, 0.05ms sim time, 1 ticks, 86667..86667.
+04/06 14:34:04 1366.437500 UNEXPECTED LONG FRAME DETECTED: 58.81ms elapsed, 0.07ms sim time, 1 ticks, 87452..87452.
+04/06 14:34:04 1366.500000 UNEXPECTED LONG FRAME DETECTED: 21.19ms elapsed, 0.07ms sim time, 4 ticks, 87453..87456.
+04/06 14:34:11 1374.015625 UNEXPECTED LONG FRAME DETECTED: 53.69ms elapsed, 0.07ms sim time, 1 ticks, 87937..87937.
+04/06 14:34:23 1385.328125 UNEXPECTED LONG FRAME DETECTED: 70.00ms elapsed, 0.09ms sim time, 1 ticks, 88661..88661.
+04/06 14:35:31 1453.937500 UNEXPECTED LONG FRAME DETECTED: 20.01ms elapsed, 0.06ms sim time, 1 ticks, 93052..93052.
+04/06 14:35:40 1462.406250 UNEXPECTED LONG FRAME DETECTED: 68.99ms elapsed, 67.64ms sim time, 1 ticks, 93594..93594.
+04/06 14:35:42 1464.140625 UNEXPECTED LONG FRAME DETECTED: 33.29ms elapsed, 0.04ms sim time, 1 ticks, 93705..93705.
+04/06 14:35:42 1464.171875 UNEXPECTED LONG FRAME DETECTED: 47.96ms elapsed, 0.07ms sim time, 2 ticks, 93706..93707.
+04/06 14:35:49 1471.812500 UNEXPECTED LONG FRAME DETECTED: 77.16ms elapsed, 0.07ms sim time, 1 ticks, 94196..94196.
+04/06 14:35:56 1478.359375 UNEXPECTED LONG FRAME DETECTED: 38.20ms elapsed, 0.04ms sim time, 1 ticks, 94615..94615.
+04/06 14:35:56 1478.406250 UNEXPECTED LONG FRAME DETECTED: 49.90ms elapsed, 0.13ms sim time, 3 ticks, 94616..94618.
+04/06 14:35:59 1481.515625 UNEXPECTED LONG FRAME DETECTED: 32.35ms elapsed, 0.05ms sim time, 1 ticks, 94817..94817.
+04/06 14:35:59 1481.546875 UNEXPECTED LONG FRAME DETECTED: 54.64ms elapsed, 0.06ms sim time, 2 ticks, 94818..94819.
+04/06 14:36:05 1487.468750 UNEXPECTED LONG FRAME DETECTED: 23.26ms elapsed, 0.07ms sim time, 2 ticks, 95197..95198.
+04/06 14:36:14 1496.906250 UNEXPECTED LONG FRAME DETECTED: 53.28ms elapsed, 0.09ms sim time, 2 ticks, 95801..95802.
+04/06 14:36:31 1513.187500 UNEXPECTED LONG FRAME DETECTED: 22.57ms elapsed, 0.04ms sim time, 1 ticks, 96844..96844.
+04/06 14:36:31 1513.218750 UNEXPECTED LONG FRAME DETECTED: 56.12ms elapsed, 0.07ms sim time, 2 ticks, 96845..96846.
+04/06 14:36:31 1513.906250 UNEXPECTED LONG FRAME DETECTED: 39.60ms elapsed, 0.04ms sim time, 1 ticks, 96890..96890.
+04/06 14:36:31 1513.953125 UNEXPECTED LONG FRAME DETECTED: 41.44ms elapsed, 0.12ms sim time, 3 ticks, 96891..96893.
+04/06 14:36:39 1521.421875 UNEXPECTED LONG FRAME DETECTED: 83.85ms elapsed, 0.07ms sim time, 1 ticks, 97371..97371.
+04/06 14:36:54 1536.531250 UNEXPECTED LONG FRAME DETECTED: 92.17ms elapsed, 0.06ms sim time, 1 ticks, 98338..98338.
+04/06 14:36:55 1537.578125 UNEXPECTED LONG FRAME DETECTED: 79.35ms elapsed, 0.08ms sim time, 1 ticks, 98405..98405.
+04/06 14:37:01 1543.359375 UNEXPECTED LONG FRAME DETECTED: 98.92ms elapsed, 0.07ms sim time, 1 ticks, 98775..98775.
+04/06 14:37:09 1551.640625 UNEXPECTED LONG FRAME DETECTED: 24.29ms elapsed, 0.05ms sim time, 1 ticks, 99305..99305.
+04/06 14:37:09 1551.671875 UNEXPECTED LONG FRAME DETECTED: 76.48ms elapsed, 0.07ms sim time, 2 ticks, 99306..99307.
+04/06 14:37:09 1551.781250 UNEXPECTED LONG FRAME DETECTED: 22.86ms elapsed, 0.06ms sim time, 1 ticks, 99314..99314.
+04/06 14:37:19 1562.046875 UNEXPECTED LONG FRAME DETECTED: 63.44ms elapsed, 0.05ms sim time, 1 ticks, 99971..99971.
+04/06 14:37:22 1564.187500 UNEXPECTED LONG FRAME DETECTED: 32.98ms elapsed, 0.12ms sim time, 1 ticks, 100108..100108.
+04/06 14:37:22 1564.218750 UNEXPECTED LONG FRAME DETECTED: 45.65ms elapsed, 0.06ms sim time, 2 ticks, 100109..100110.
+04/06 14:37:22 1564.265625 UNEXPECTED LONG FRAME DETECTED: 20.25ms elapsed, 0.06ms sim time, 3 ticks, 100111..100113.
+04/06 14:37:28 1570.859375 UNEXPECTED LONG FRAME DETECTED: 62.21ms elapsed, 0.07ms sim time, 1 ticks, 100535..100535.
+04/06 14:37:28 1570.953125 UNEXPECTED LONG FRAME DETECTED: 22.93ms elapsed, 0.05ms sim time, 1 ticks, 100541..100541.
+04/06 14:37:44 1586.828125 UNEXPECTED LONG FRAME DETECTED: 97.66ms elapsed, 0.06ms sim time, 1 ticks, 101557..101557.
+04/06 14:37:50 1592.234375 UNEXPECTED LONG FRAME DETECTED: 64.52ms elapsed, 0.07ms sim time, 1 ticks, 101903..101903.
+04/06 14:38:00 1603.031250 UNEXPECTED LONG FRAME DETECTED: 81.12ms elapsed, 0.06ms sim time, 1 ticks, 102594..102594.
+04/06 14:38:11 1613.843750 UNEXPECTED LONG FRAME DETECTED: 80.12ms elapsed, 0.07ms sim time, 1 ticks, 103286..103286.
+04/06 14:38:25 1627.828125 UNEXPECTED LONG FRAME DETECTED: 64.08ms elapsed, 0.06ms sim time, 1 ticks, 104181..104181.
+04/06 14:38:25 1627.890625 UNEXPECTED LONG FRAME DETECTED: 31.82ms elapsed, 0.09ms sim time, 4 ticks, 104182..104185.
+04/06 14:38:26 1628.140625 UNEXPECTED LONG FRAME DETECTED: 20.52ms elapsed, 0.06ms sim time, 1 ticks, 104201..104201.
+04/06 14:38:26 1628.171875 UNEXPECTED LONG FRAME DETECTED: 101.91ms elapsed, 0.07ms sim time, 2 ticks, 104202..104203.
+04/06 14:38:34 1636.156250 UNEXPECTED LONG FRAME DETECTED: 89.70ms elapsed, 0.08ms sim time, 1 ticks, 104714..104714.
+04/06 14:38:44 1646.796875 UNEXPECTED LONG FRAME DETECTED: 97.21ms elapsed, 0.07ms sim time, 1 ticks, 105395..105395.
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 14:39:57 ---
+04/06 14:39:32 [Server]       loadmap int( 1 = 0x1 )
+04/06 14:39:32 [Server]       changelevel int( 0 = 0x0 )
+04/06 14:39:32 [Server]       map de_inferno
+04/06 14:39:32 [Server]       mapgroup 
+04/06 14:39:32 [Server]       requires_attr 
+04/06 14:39:32 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 14:39:32 [Server]       requires_attr_reward 
+04/06 14:39:32 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 14:39:32 [Server]       numSlots int( 20 = 0x14 )
+04/06 14:39:32 [Server]       c_game_type int( 0 = 0x0 )
+04/06 14:39:32 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 14:39:32 [Server]       default_game_type int( 0 = 0x0 )
+04/06 14:39:32 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 14:39:32 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 14:39:32 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 14:39:32 [Server]       ct_models {
+04/06 14:39:32 [Server]          ctm_sas
+04/06 14:39:32 [Server]          ctm_sas_variantA
+04/06 14:39:32 [Server]          ctm_sas_variantB
+04/06 14:39:32 [Server]          ctm_sas_variantC
+04/06 14:39:32 [Server]          ctm_sas_variantD
+04/06 14:39:32 [Server]       }
+04/06 14:39:32 [Server]       t_models {
+04/06 14:39:32 [Server]          tm_separatist
+04/06 14:39:32 [Server]          tm_separatist_variantA
+04/06 14:39:32 [Server]          tm_separatist_variantB
+04/06 14:39:32 [Server]          tm_separatist_variantC
+04/06 14:39:32 [Server]          tm_separatist_variantD
+04/06 14:39:32 [Server]       }
+04/06 14:39:32 [Server]     }
+04/06 14:39:32 [Server]   }
+04/06 14:39:32 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 14:39:32 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 14:39:32 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 14:39:32 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 14:39:32 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 14:39:32 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 14:39:32 [Server] Created physics for de_inferno
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 [Server] SV:  32 player server started
+04/06 14:39:32 [Server] SV:  addon='3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317'
+04/06 14:39:32 [MultiAddonManager] Steam API Activated
+04/06 14:39:32 [MultiAddonManager] Refreshing addons (3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317)
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3284309069 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 187002729 is not compatible with Source 2, skipping
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3560086317 is already mounted
+04/06 14:39:32 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 14:39:32 [HostStateManager] Host activate: Loading (de_inferno)
+04/06 14:39:38 6.937500 UNEXPECTED LONG FRAME DETECTED: 66.58ms elapsed, 0.05ms sim time, 1 ticks, 444..444.
+04/06 14:39:38 7.000000 UNEXPECTED LONG FRAME DETECTED: 81.97ms elapsed, 0.16ms sim time, 4 ticks, 445..448.
+04/06 14:39:39 7.718750 UNEXPECTED LONG FRAME DETECTED: 138.84ms elapsed, 0.08ms sim time, 1 ticks, 494..494.
+04/06 14:39:41 [ServerLog] rcon from "26.43.61.19:52698": command "status"
+04/06 14:39:41 Server:  Running [26.43.61.19:27018]
+04/06 14:39:41 Client:  Disconnected
+04/06 14:39:41 [EngineServiceManager] ----- Status -----
+04/06 14:39:41 [EngineServiceManager] @ Current  :  game
+04/06 14:39:41 [Server] source   : console
+04/06 14:39:41 [Server] hostname : CS2 Server
+04/06 14:39:41 [Server] spawn    : 1
+04/06 14:39:41 [Server] version  : 1.41.4.1/14141 10679 secure  public
+04/06 14:39:41 [Server] steamid  : [A:1:4026171407:49365] (90284017634148367)
+04/06 14:39:41 [Server] udp/ip   : 26.43.61.19:27018 (public 45.190.220.175:27018)
+04/06 14:39:41 [Server] os/type  : Windows dedicated
+04/06 14:39:41 [Server] players  : 0 humans, 0 bots (0 max) (hibernating) (unreserved)
+04/06 14:39:41 [Server] ---------spawngroups----
+04/06 14:39:41 [Server] loaded spawngroup(  1)  : SV:  [1: de_inferno | main lump | mapload]
+04/06 14:39:41 [Server] loaded spawngroup(  2)  : SV:  [2: maps/prefabs/de_inferno/inferno_skybox | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_wingman_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  8)  : SV:  [8: prefabs/misc/terrorist_wingman_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  9)  : SV:  [9: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup( 10)  : SV:  [10: prefabs/misc/team_select | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] ---------players--------
+04/06 14:39:41 [Server]   id     time ping loss      state   rate adr name
+04/06 14:39:41 [Server] #end
+
+----------------------------------------------------
+2026-04-06 14:40:13 - INFO - Iniciando SteamCMD (Atualização/Validação)...
+2026-04-06 14:42:46 - INFO - Atualização concluída com sucesso!
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 14:45:26 ---
+04/06 14:39:32 [Server]       loadmap int( 1 = 0x1 )
+04/06 14:39:32 [Server]       changelevel int( 0 = 0x0 )
+04/06 14:39:32 [Server]       map de_inferno
+04/06 14:39:32 [Server]       mapgroup 
+04/06 14:39:32 [Server]       requires_attr 
+04/06 14:39:32 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 14:39:32 [Server]       requires_attr_reward 
+04/06 14:39:32 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 14:39:32 [Server]       numSlots int( 20 = 0x14 )
+04/06 14:39:32 [Server]       c_game_type int( 0 = 0x0 )
+04/06 14:39:32 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 14:39:32 [Server]       default_game_type int( 0 = 0x0 )
+04/06 14:39:32 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 14:39:32 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 14:39:32 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 14:39:32 [Server]       ct_models {
+04/06 14:39:32 [Server]          ctm_sas
+04/06 14:39:32 [Server]          ctm_sas_variantA
+04/06 14:39:32 [Server]          ctm_sas_variantB
+04/06 14:39:32 [Server]          ctm_sas_variantC
+04/06 14:39:32 [Server]          ctm_sas_variantD
+04/06 14:39:32 [Server]       }
+04/06 14:39:32 [Server]       t_models {
+04/06 14:39:32 [Server]          tm_separatist
+04/06 14:39:32 [Server]          tm_separatist_variantA
+04/06 14:39:32 [Server]          tm_separatist_variantB
+04/06 14:39:32 [Server]          tm_separatist_variantC
+04/06 14:39:32 [Server]          tm_separatist_variantD
+04/06 14:39:32 [Server]       }
+04/06 14:39:32 [Server]     }
+04/06 14:39:32 [Server]   }
+04/06 14:39:32 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 14:39:32 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 14:39:32 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 14:39:32 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 14:39:32 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 14:39:32 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 14:39:32 [Server] Created physics for de_inferno
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 [Server] SV:  32 player server started
+04/06 14:39:32 [Server] SV:  addon='3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317'
+04/06 14:39:32 [MultiAddonManager] Steam API Activated
+04/06 14:39:32 [MultiAddonManager] Refreshing addons (3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317)
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3284309069 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 187002729 is not compatible with Source 2, skipping
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3560086317 is already mounted
+04/06 14:39:32 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 14:39:32 [HostStateManager] Host activate: Loading (de_inferno)
+04/06 14:39:38 6.937500 UNEXPECTED LONG FRAME DETECTED: 66.58ms elapsed, 0.05ms sim time, 1 ticks, 444..444.
+04/06 14:39:38 7.000000 UNEXPECTED LONG FRAME DETECTED: 81.97ms elapsed, 0.16ms sim time, 4 ticks, 445..448.
+04/06 14:39:39 7.718750 UNEXPECTED LONG FRAME DETECTED: 138.84ms elapsed, 0.08ms sim time, 1 ticks, 494..494.
+04/06 14:39:41 [ServerLog] rcon from "26.43.61.19:52698": command "status"
+04/06 14:39:41 Server:  Running [26.43.61.19:27018]
+04/06 14:39:41 Client:  Disconnected
+04/06 14:39:41 [EngineServiceManager] ----- Status -----
+04/06 14:39:41 [EngineServiceManager] @ Current  :  game
+04/06 14:39:41 [Server] source   : console
+04/06 14:39:41 [Server] hostname : CS2 Server
+04/06 14:39:41 [Server] spawn    : 1
+04/06 14:39:41 [Server] version  : 1.41.4.1/14141 10679 secure  public
+04/06 14:39:41 [Server] steamid  : [A:1:4026171407:49365] (90284017634148367)
+04/06 14:39:41 [Server] udp/ip   : 26.43.61.19:27018 (public 45.190.220.175:27018)
+04/06 14:39:41 [Server] os/type  : Windows dedicated
+04/06 14:39:41 [Server] players  : 0 humans, 0 bots (0 max) (hibernating) (unreserved)
+04/06 14:39:41 [Server] ---------spawngroups----
+04/06 14:39:41 [Server] loaded spawngroup(  1)  : SV:  [1: de_inferno | main lump | mapload]
+04/06 14:39:41 [Server] loaded spawngroup(  2)  : SV:  [2: maps/prefabs/de_inferno/inferno_skybox | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_wingman_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  8)  : SV:  [8: prefabs/misc/terrorist_wingman_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  9)  : SV:  [9: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup( 10)  : SV:  [10: prefabs/misc/team_select | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] ---------players--------
+04/06 14:39:41 [Server]   id     time ping loss      state   rate adr name
+04/06 14:39:41 [Server] #end
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 14:56:17 ---
+04/06 14:39:32 [Server]       loadmap int( 1 = 0x1 )
+04/06 14:39:32 [Server]       changelevel int( 0 = 0x0 )
+04/06 14:39:32 [Server]       map de_inferno
+04/06 14:39:32 [Server]       mapgroup 
+04/06 14:39:32 [Server]       requires_attr 
+04/06 14:39:32 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 14:39:32 [Server]       requires_attr_reward 
+04/06 14:39:32 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 14:39:32 [Server]       numSlots int( 20 = 0x14 )
+04/06 14:39:32 [Server]       c_game_type int( 0 = 0x0 )
+04/06 14:39:32 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 14:39:32 [Server]       default_game_type int( 0 = 0x0 )
+04/06 14:39:32 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 14:39:32 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 14:39:32 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 14:39:32 [Server]       ct_models {
+04/06 14:39:32 [Server]          ctm_sas
+04/06 14:39:32 [Server]          ctm_sas_variantA
+04/06 14:39:32 [Server]          ctm_sas_variantB
+04/06 14:39:32 [Server]          ctm_sas_variantC
+04/06 14:39:32 [Server]          ctm_sas_variantD
+04/06 14:39:32 [Server]       }
+04/06 14:39:32 [Server]       t_models {
+04/06 14:39:32 [Server]          tm_separatist
+04/06 14:39:32 [Server]          tm_separatist_variantA
+04/06 14:39:32 [Server]          tm_separatist_variantB
+04/06 14:39:32 [Server]          tm_separatist_variantC
+04/06 14:39:32 [Server]          tm_separatist_variantD
+04/06 14:39:32 [Server]       }
+04/06 14:39:32 [Server]     }
+04/06 14:39:32 [Server]   }
+04/06 14:39:32 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 14:39:32 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 14:39:32 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 14:39:32 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 14:39:32 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 14:39:32 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 14:39:32 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 14:39:32 [Server] Created physics for de_inferno
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 14:39:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 14:39:32 [Server] SV:  32 player server started
+04/06 14:39:32 [Server] SV:  addon='3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317'
+04/06 14:39:32 [MultiAddonManager] Steam API Activated
+04/06 14:39:32 [MultiAddonManager] Refreshing addons (3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317)
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3284309069 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 187002729 is not compatible with Source 2, skipping
+04/06 14:39:32 [MultiAddonManager] MountAddon: Addon 3560086317 is already mounted
+04/06 14:39:32 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 14:39:32 [HostStateManager] Host activate: Loading (de_inferno)
+04/06 14:39:38 6.937500 UNEXPECTED LONG FRAME DETECTED: 66.58ms elapsed, 0.05ms sim time, 1 ticks, 444..444.
+04/06 14:39:38 7.000000 UNEXPECTED LONG FRAME DETECTED: 81.97ms elapsed, 0.16ms sim time, 4 ticks, 445..448.
+04/06 14:39:39 7.718750 UNEXPECTED LONG FRAME DETECTED: 138.84ms elapsed, 0.08ms sim time, 1 ticks, 494..494.
+04/06 14:39:41 [ServerLog] rcon from "26.43.61.19:52698": command "status"
+04/06 14:39:41 Server:  Running [26.43.61.19:27018]
+04/06 14:39:41 Client:  Disconnected
+04/06 14:39:41 [EngineServiceManager] ----- Status -----
+04/06 14:39:41 [EngineServiceManager] @ Current  :  game
+04/06 14:39:41 [Server] source   : console
+04/06 14:39:41 [Server] hostname : CS2 Server
+04/06 14:39:41 [Server] spawn    : 1
+04/06 14:39:41 [Server] version  : 1.41.4.1/14141 10679 secure  public
+04/06 14:39:41 [Server] steamid  : [A:1:4026171407:49365] (90284017634148367)
+04/06 14:39:41 [Server] udp/ip   : 26.43.61.19:27018 (public 45.190.220.175:27018)
+04/06 14:39:41 [Server] os/type  : Windows dedicated
+04/06 14:39:41 [Server] players  : 0 humans, 0 bots (0 max) (hibernating) (unreserved)
+04/06 14:39:41 [Server] ---------spawngroups----
+04/06 14:39:41 [Server] loaded spawngroup(  1)  : SV:  [1: de_inferno | main lump | mapload]
+04/06 14:39:41 [Server] loaded spawngroup(  2)  : SV:  [2: maps/prefabs/de_inferno/inferno_skybox | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_wingman_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  8)  : SV:  [8: prefabs/misc/terrorist_wingman_intro | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup(  9)  : SV:  [9: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] loaded spawngroup( 10)  : SV:  [10: prefabs/misc/team_select | main lump | mapload | point_prefab]
+04/06 14:39:41 [Server] ---------players--------
+04/06 14:39:41 [Server]   id     time ping loss      state   rate adr name
+04/06 14:39:41 [Server] #end
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:01:43 ---
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_gamma.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_glove.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_armsdeal1.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [AnimResource] Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:01:29 [Server] SV:  Connection to Steam servers successful.
+04/06 15:01:29 [Server] SV:  ServerSteamID=[G:1:13832160] (85568392933871584).
+04/06 15:01:29 [STARTUP] {3.692} logged on to Steam
+04/06 15:01:29 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:85568392933871584
+04/06 15:01:29 [SteamNetSockets] AuthStatus (steamid:85568392933871584):  Attempting  (Requesting cert)
+04/06 15:01:29 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '155.133.227.55:3478' as per SteamNetworkingSocketsSerialized
+04/06 15:01:29 [Server] SV:  VAC secure mode is activated.
+04/06 15:01:29 [SteamNetSockets] AuthStatus (steamid:85568392933871584):  OK  (OK)
+04/06 15:01:29 [SteamNetSockets] Certificate expires in 47h49m at 1775670642 (current time 1775498488), will renew in 45h49m
+04/06 15:01:30 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:01:30 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:01:30 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:01:30 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 44.886162ms
+04/06 15:01:30 GC Connection established for server version 2000777, instance idx 1
+04/06 15:01:30 [STARTUP] {4.816} activated session on GC
+04/06 15:01:30 [Server] SV:  Spawn Server: de_inferno
+04/06 15:01:30 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:01:30 [Server]   ::ExecGameTypeCfg {
+04/06 15:01:30 [Server]     map {
+04/06 15:01:30 [Server]       mapname de_inferno
+04/06 15:01:30 [Server]     }
+04/06 15:01:30 [Server]     launchoptions {
+04/06 15:01:30 [Server]       levelname de_inferno
+04/06 15:01:30 [Server]       mode dedicated
+04/06 15:01:30 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:01:30 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:01:30 [Server]       map de_inferno
+04/06 15:01:30 [Server]       mapgroup 
+04/06 15:01:30 [Server]       requires_attr 
+04/06 15:01:30 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:01:30 [Server]       requires_attr_reward 
+04/06 15:01:30 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:01:30 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:01:30 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:01:30 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:01:30 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:01:30 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:01:30 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:01:30 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:01:30 [Server]       ct_models {
+04/06 15:01:30 [Server]          ctm_sas
+04/06 15:01:30 [Server]          ctm_sas_variantA
+04/06 15:01:30 [Server]          ctm_sas_variantB
+04/06 15:01:30 [Server]          ctm_sas_variantC
+04/06 15:01:30 [Server]          ctm_sas_variantD
+04/06 15:01:30 [Server]       }
+04/06 15:01:30 [Server]       t_models {
+04/06 15:01:30 [Server]          tm_separatist
+04/06 15:01:30 [Server]          tm_separatist_variantA
+04/06 15:01:30 [Server]          tm_separatist_variantB
+04/06 15:01:30 [Server]          tm_separatist_variantC
+04/06 15:01:30 [Server]          tm_separatist_variantD
+04/06 15:01:30 [Server]       }
+04/06 15:01:30 [Server]     }
+04/06 15:01:30 [Server]   }
+04/06 15:01:30 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 15:01:30 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 15:01:30 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:01:30 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:01:30 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:01:30 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 15:01:30 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 15:01:30 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 15:01:30 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:01:30 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:01:30 [Server] Created physics for de_inferno
+04/06 15:01:30 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 15:01:30 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 15:01:30 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 15:01:30 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 15:01:30 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 15:01:30 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:01:30 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:01:30 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:01:30 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:01:30 [Server] SV:  32 player server started
+04/06 15:01:30 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 15:01:30 [HostStateManager] Host activate: Loading (de_inferno)
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:02:41 ---
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_glove.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_wildfire.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_armsdeal1.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [AnimResource] Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:02:24 [Server] SV:  Connection to Steam servers successful.
+04/06 15:02:24 [Server] SV:  ServerSteamID=[G:1:13832160] (85568392933871584).
+04/06 15:02:24 [STARTUP] {3.765} logged on to Steam
+04/06 15:02:25 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:85568392933871584
+04/06 15:02:25 [SteamNetSockets] AuthStatus (steamid:85568392933871584):  Attempting  (Requesting cert)
+04/06 15:02:25 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '155.133.227.39:3478' as per SteamNetworkingSocketsSerialized
+04/06 15:02:25 [Server] SV:  VAC secure mode is activated.
+04/06 15:02:25 [SteamNetSockets] AuthStatus (steamid:85568392933871584):  OK  (OK)
+04/06 15:02:25 [SteamNetSockets] Certificate expires in 47h48m at 1775670642 (current time 1775498544), will renew in 45h48m
+04/06 15:02:26 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:02:26 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:02:26 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:02:26 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 45.272787ms
+04/06 15:02:26 GC Connection established for server version 2000777, instance idx 1
+04/06 15:02:26 [STARTUP] {4.895} activated session on GC
+04/06 15:02:26 [Server] SV:  Spawn Server: de_inferno
+04/06 15:02:26 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:02:26 [Server]   ::ExecGameTypeCfg {
+04/06 15:02:26 [Server]     map {
+04/06 15:02:26 [Server]       mapname de_inferno
+04/06 15:02:26 [Server]     }
+04/06 15:02:26 [Server]     launchoptions {
+04/06 15:02:26 [Server]       levelname de_inferno
+04/06 15:02:26 [Server]       mode dedicated
+04/06 15:02:26 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:02:26 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:02:26 [Server]       map de_inferno
+04/06 15:02:26 [Server]       mapgroup 
+04/06 15:02:26 [Server]       requires_attr 
+04/06 15:02:26 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:02:26 [Server]       requires_attr_reward 
+04/06 15:02:26 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:02:26 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:02:26 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:02:26 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:02:26 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:02:26 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:02:26 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:02:26 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:02:26 [Server]       ct_models {
+04/06 15:02:26 [Server]          ctm_sas
+04/06 15:02:26 [Server]          ctm_sas_variantA
+04/06 15:02:26 [Server]          ctm_sas_variantB
+04/06 15:02:26 [Server]          ctm_sas_variantC
+04/06 15:02:26 [Server]          ctm_sas_variantD
+04/06 15:02:26 [Server]       }
+04/06 15:02:26 [Server]       t_models {
+04/06 15:02:26 [Server]          tm_separatist
+04/06 15:02:26 [Server]          tm_separatist_variantA
+04/06 15:02:26 [Server]          tm_separatist_variantB
+04/06 15:02:26 [Server]          tm_separatist_variantC
+04/06 15:02:26 [Server]          tm_separatist_variantD
+04/06 15:02:26 [Server]       }
+04/06 15:02:26 [Server]     }
+04/06 15:02:26 [Server]   }
+04/06 15:02:26 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 15:02:26 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 15:02:26 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:02:26 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:02:26 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:02:26 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 15:02:26 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 15:02:26 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 15:02:26 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:02:26 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:02:26 [Server] Created physics for de_inferno
+04/06 15:02:26 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 15:02:26 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 15:02:26 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 15:02:26 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 15:02:26 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 15:02:26 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:02:26 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:02:26 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:02:26 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:02:26 [Server] SV:  32 player server started
+04/06 15:02:26 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 15:02:26 [HostStateManager] Host activate: Loading (de_inferno)
+
+----------------------------------------------------
+2026-04-06 15:02:51 - INFO - Iniciando SteamCMD (Atualização/Validação)...
+2026-04-06 15:05:14 - INFO - Atualização concluída com sucesso!
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:11:07 ---
+04/06 15:10:13 [SV CommandQueue] 'Terrington' took 13.4ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:13 113.203125 Long frame (WarmupPeriod): 109.48ms elapsed, 87.65ms sim time, 5 ticks, 7241..7245.
+04/06 15:10:13 [SV CommandQueue] 'Frank' took 7.6ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:13 113.296875 Long frame (WarmupPeriod): 75.06ms elapsed, 60.93ms sim time, 6 ticks, 7246..7251.
+04/06 15:10:13 113.375000 Long frame (WarmupPeriod): 114.92ms elapsed, 110.98ms sim time, 5 ticks, 7252..7256.
+04/06 15:10:13 [SV CommandQueue] 'Faultline' took 13.4ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:13 [SV CommandQueue] 'Faultline' took 11.9ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:13 113.468750 Long frame (WarmupPeriod): 100.57ms elapsed, 88.62ms sim time, 6 ticks, 7257..7262.
+04/06 15:10:13 113.578125 Long frame (WarmupPeriod): 40.08ms elapsed, 37.97ms sim time, 7 ticks, 7263..7269.
+04/06 15:10:14 113.703125 Long frame (WarmupPeriod): 28.70ms elapsed, 8.87ms sim time, 1 ticks, 7277..7277.
+04/06 15:10:14 113.718750 Long frame (WarmupPeriod): 18.59ms elapsed, 15.51ms sim time, 1 ticks, 7278..7278.
+04/06 15:10:14 113.953125 Long frame (WarmupPeriod): 19.63ms elapsed, 15.62ms sim time, 1 ticks, 7293..7293.
+04/06 15:10:14 114.078125 Long frame (WarmupPeriod): 39.95ms elapsed, 34.68ms sim time, 1 ticks, 7301..7301.
+04/06 15:10:14 114.125000 Long frame (WarmupPeriod): 19.91ms elapsed, 17.43ms sim time, 3 ticks, 7302..7304.
+04/06 15:10:28 [Allies Chat][Astral ã (1846578965)]: /admincontrol
+04/06 15:10:28 [SV CommandQueue] 'Kong' took 5.8ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:28 128.484375 Long frame (WarmupPeriod): 17.78ms elapsed, 16.44ms sim time, 2 ticks, 8222..8223.
+04/06 15:10:32 132.640625 Long frame (WarmupPeriod): 17.25ms elapsed, 15.05ms sim time, 1 ticks, 8489..8489.
+04/06 15:10:34 [SV CommandQueue] 'Terrington' took 5.2ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:36 CNavMesh::TestRayToMesh error.  Ray did not exit nav area.
+04/06 15:10:39 [SV CommandQueue] 'Orlo' took 8.1ms to execute 1 commands, backlog is 0 commands
+04/06 15:10:40 139.671875 Long frame (WarmupPeriod): 19.52ms elapsed, 17.28ms sim time, 1 ticks, 8939..8939.
+04/06 15:10:52 [SteamNetSockets] [#4116480753 UDP steamid:76561199806844693@26.43.61.19:51332 'Astral ã'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+04/06 15:10:53 [NetSteamConn] Steam Net connection #4116480753 UDP steamid:76561199806844693@26.43.61.19:51332 'Astral ã' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+04/06 15:10:53 [Networking] Netchan 'Astral ã' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+04/06 15:10:53 [NetSteamConn] CloseSteamNetConnection handle #4116480753 (userdata 0)
+04/06 15:10:53 [NetSteamConn] Disassociating NetChan Astral ã @ 26.43.61.19:51332 (26.43.61.19:51332) from Steam Net Connection handle #4116480753 (userdata 0)
+04/06 15:10:53 [NetSteamConn] Removing Steam Net Connection for 26.43.61.19:51332, handle #4116480753
+04/06 15:10:53 [Server] Disconnect client 'Astral ã' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+04/06 15:10:53 "Astral ã<0><[U:1:1846578965]><CT>" ChangeTeam() CTMDBG , team 3, req team 0 willSwitch 0, 152.75 
+04/06 15:10:53 [SignonState] Client 0 'Astral ã' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+04/06 15:10:53 Server is hibernating
+04/06 15:10:53 ResetGameConVarsToDefaults
+04/06 15:10:53 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:10:53 [Server]   ::ExecGameTypeCfg {
+04/06 15:10:53 [Server]     map {
+04/06 15:10:53 [Server]       mapname de_inferno
+04/06 15:10:53 [Server]     }
+04/06 15:10:53 [Server]     launchoptions {
+04/06 15:10:53 [Server]       levelname de_inferno
+04/06 15:10:53 [Server]       mode dedicated
+04/06 15:10:53 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:10:53 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:10:53 [Server]       map de_inferno
+04/06 15:10:53 [Server]       mapgroup 
+04/06 15:10:53 [Server]       requires_attr 
+04/06 15:10:53 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:10:53 [Server]       requires_attr_reward 
+04/06 15:10:53 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:10:53 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:10:53 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:10:53 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:10:53 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:10:53 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:10:53 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:10:53 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:10:53 [Server]       ct_models {
+04/06 15:10:53 [Server]          ctm_sas
+04/06 15:10:53 [Server]          ctm_sas_variantA
+04/06 15:10:53 [Server]          ctm_sas_variantB
+04/06 15:10:53 [Server]          ctm_sas_variantC
+04/06 15:10:53 [Server]          ctm_sas_variantD
+04/06 15:10:53 [Server]       }
+04/06 15:10:53 [Server]       t_models {
+04/06 15:10:53 [Server]          tm_separatist
+04/06 15:10:53 [Server]          tm_separatist_variantA
+04/06 15:10:53 [Server]          tm_separatist_variantB
+04/06 15:10:53 [Server]          tm_separatist_variantC
+04/06 15:10:53 [Server]          tm_separatist_variantD
+04/06 15:10:53 [Server]       }
+04/06 15:10:53 [Server]     }
+04/06 15:10:53 [Server]   }
+04/06 15:10:53 [Server] SV:  Dropped client 'Astral ã' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+04/06 15:10:53 152.750000 Long frame (client_disconnected): 50.45ms elapsed, 50.12ms sim time, 1 ticks, 9776..9776.
+04/06 15:10:53 153.343750 UNEXPECTED LONG FRAME DETECTED: 27.01ms elapsed, 0.09ms sim time, 1 ticks, 9814..9814.  (Last amnesty was 'client_disconnected', 0.06s ago)
+04/06 15:10:54 153.765625 UNEXPECTED LONG FRAME DETECTED: 55.39ms elapsed, 0.05ms sim time, 1 ticks, 9841..9841.  (Last amnesty was 'client_disconnected', 0.50s ago)
+04/06 15:10:54 153.828125 UNEXPECTED LONG FRAME DETECTED: 131.97ms elapsed, 0.09ms sim time, 4 ticks, 9842..9845.  (Last amnesty was 'client_disconnected', 0.64s ago)
+04/06 15:10:54 154.203125 UNEXPECTED LONG FRAME DETECTED: 79.13ms elapsed, 0.07ms sim time, 1 ticks, 9869..9869.  (Last amnesty was 'client_disconnected', 1.00s ago)
+04/06 15:10:54 154.281250 UNEXPECTED LONG FRAME DETECTED: 148.04ms elapsed, 0.12ms sim time, 5 ticks, 9870..9874.  (Last amnesty was 'client_disconnected', 1.14s ago)
+04/06 15:10:55 154.781250 UNEXPECTED LONG FRAME DETECTED: 40.38ms elapsed, 0.06ms sim time, 1 ticks, 9906..9906.  (Last amnesty was 'client_disconnected', 1.58s ago)
+04/06 15:10:55 155.187500 UNEXPECTED LONG FRAME DETECTED: 29.65ms elapsed, 0.05ms sim time, 1 ticks, 9932..9932.  (Last amnesty was 'client_disconnected', 1.98s ago)
+04/06 15:10:58 157.578125 UNEXPECTED LONG FRAME DETECTED: 179.95ms elapsed, 0.06ms sim time, 1 ticks, 10085..10085.  (Last amnesty was 'client_disconnected', 4.52s ago)
+04/06 15:10:58 157.703125 UNEXPECTED LONG FRAME DETECTED: 56.15ms elapsed, 0.06ms sim time, 1 ticks, 10093..10093.  (Last amnesty was 'client_disconnected', 4.59s ago)
+04/06 15:10:58 157.765625 UNEXPECTED LONG FRAME DETECTED: 107.37ms elapsed, 0.06ms sim time, 1 ticks, 10097..10097.  (Last amnesty was 'client_disconnected', 4.71s ago)
+04/06 15:10:58 157.875000 UNEXPECTED LONG FRAME DETECTED: 109.39ms elapsed, 0.06ms sim time, 1 ticks, 10104..10104.  (Last amnesty was 'client_disconnected', 4.84s ago)
+04/06 15:10:58 158.000000 UNEXPECTED LONG FRAME DETECTED: 69.21ms elapsed, 0.05ms sim time, 1 ticks, 10112..10112.  (Last amnesty was 'client_disconnected', 4.92s ago)
+04/06 15:10:58 158.078125 UNEXPECTED LONG FRAME DETECTED: 23.28ms elapsed, 0.29ms sim time, 1 ticks, 10117..10117.  (Last amnesty was 'client_disconnected', 4.96s ago)
+04/06 15:10:58 158.171875 UNEXPECTED LONG FRAME DETECTED: 141.03ms elapsed, 0.06ms sim time, 1 ticks, 10123..10123.
+04/06 15:10:58 158.296875 UNEXPECTED LONG FRAME DETECTED: 23.98ms elapsed, 0.08ms sim time, 1 ticks, 10131..10131.
+04/06 15:10:58 158.328125 UNEXPECTED LONG FRAME DETECTED: 35.77ms elapsed, 0.06ms sim time, 2 ticks, 10132..10133.
+04/06 15:10:58 158.375000 UNEXPECTED LONG FRAME DETECTED: 28.73ms elapsed, 0.06ms sim time, 1 ticks, 10136..10136.
+04/06 15:10:58 158.421875 UNEXPECTED LONG FRAME DETECTED: 32.93ms elapsed, 0.05ms sim time, 1 ticks, 10139..10139.
+04/06 15:10:59 158.468750 UNEXPECTED LONG FRAME DETECTED: 20.55ms elapsed, 0.07ms sim time, 1 ticks, 10142..10142.
+04/06 15:10:59 158.500000 UNEXPECTED LONG FRAME DETECTED: 28.51ms elapsed, 0.06ms sim time, 1 ticks, 10144..10144.
+04/06 15:10:59 158.546875 UNEXPECTED LONG FRAME DETECTED: 23.57ms elapsed, 0.07ms sim time, 1 ticks, 10147..10147.
+04/06 15:10:59 158.593750 UNEXPECTED LONG FRAME DETECTED: 26.21ms elapsed, 0.08ms sim time, 1 ticks, 10150..10150.
+04/06 15:10:59 158.625000 UNEXPECTED LONG FRAME DETECTED: 26.85ms elapsed, 0.07ms sim time, 1 ticks, 10152..10152.
+04/06 15:10:59 158.671875 UNEXPECTED LONG FRAME DETECTED: 35.23ms elapsed, 0.06ms sim time, 1 ticks, 10155..10155.
+04/06 15:11:00 159.718750 UNEXPECTED LONG FRAME DETECTED: 35.71ms elapsed, 0.09ms sim time, 1 ticks, 10222..10222.
+04/06 15:11:01 160.703125 UNEXPECTED LONG FRAME DETECTED: 120.82ms elapsed, 0.07ms sim time, 1 ticks, 10285..10285.
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:16:52 ---
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_bloodhound.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_shadow.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_25.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_30.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_gamma.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_26.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:01 [AnimResource] Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_spectrum.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_spectrum2.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_wildfire.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_armsdeal1.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_glove.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [AnimResource] Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:16:02 [Server] SV:  VAC secure mode is activated.
+04/06 15:16:02 GC Connection established for server version 2000777, instance idx 1
+04/06 15:16:02 [STARTUP] {4.252} activated session on GC
+04/06 15:16:03 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:16:03 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:16:03 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:16:03 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 45.279272ms
+04/06 15:16:03 [Server] SV:  Spawn Server: de_inferno
+04/06 15:16:03 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:16:03 [Server]   ::ExecGameTypeCfg {
+04/06 15:16:03 [Server]     map {
+04/06 15:16:03 [Server]       mapname de_inferno
+04/06 15:16:03 [Server]     }
+04/06 15:16:03 [Server]     launchoptions {
+04/06 15:16:03 [Server]       levelname de_inferno
+04/06 15:16:03 [Server]       mode dedicated
+04/06 15:16:03 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:16:03 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:16:03 [Server]       map de_inferno
+04/06 15:16:03 [Server]       mapgroup 
+04/06 15:16:03 [Server]       requires_attr 
+04/06 15:16:03 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:16:03 [Server]       requires_attr_reward 
+04/06 15:16:03 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:16:03 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:16:03 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:16:03 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:16:03 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:16:03 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:16:03 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:16:03 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:16:03 [Server]       ct_models {
+04/06 15:16:03 [Server]          ctm_sas
+04/06 15:16:03 [Server]          ctm_sas_variantA
+04/06 15:16:03 [Server]          ctm_sas_variantB
+04/06 15:16:03 [Server]          ctm_sas_variantC
+04/06 15:16:03 [Server]          ctm_sas_variantD
+04/06 15:16:03 [Server]       }
+04/06 15:16:03 [Server]       t_models {
+04/06 15:16:03 [Server]          tm_separatist
+04/06 15:16:03 [Server]          tm_separatist_variantA
+04/06 15:16:03 [Server]          tm_separatist_variantB
+04/06 15:16:03 [Server]          tm_separatist_variantC
+04/06 15:16:03 [Server]          tm_separatist_variantD
+04/06 15:16:03 [Server]       }
+04/06 15:16:03 [Server]     }
+04/06 15:16:03 [Server]   }
+04/06 15:16:03 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 15:16:03 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 15:16:03 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:16:03 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:16:03 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:16:03 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 15:16:03 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 15:16:03 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 15:16:03 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:16:03 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:16:03 [Server] Created physics for de_inferno
+04/06 15:16:03 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 15:16:03 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 15:16:03 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 15:16:03 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 15:16:03 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 15:16:03 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:16:03 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:16:03 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:16:03 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:16:03 [Server] SV:  32 player server started
+04/06 15:16:03 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 15:16:03 [HostStateManager] Host activate: Loading (de_inferno)
+
+----------------------------------------------------
+2026-04-06 15:17:05 - INFO - Iniciando SteamCMD (Atualização/Validação)...
+2026-04-06 15:19:28 - INFO - SteamCMD finalizado. Verificando Metamod...
+2026-04-06 15:19:28 - INFO - Injetando Metamod no gameinfo.gi...
+2026-04-06 15:19:28 - INFO - Metamod configurado com sucesso!
+2026-04-06 15:19:28 - INFO - === PROCESSO CONCLUÍDO COM SUCESSO ===
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:25:56 ---
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_upper_l_twist1"
+04/06 15:24:30 [AnimResource] Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "chesthier_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "leg_l_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "leg_r_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "scapula_r"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "leg_upper_l_twist1"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "chesthier_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_l_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_r_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "scapula_r"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_upper_l_twist1"
+04/06 15:24:30 [AnimResource] Model models/props/crates/csgo_drop_crate_shadow.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:24:31 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:24:31 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:31 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:31 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 44.522141ms
+04/06 15:24:31 [Server] SV:  Spawn Server: de_inferno
+04/06 15:24:31 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:24:31 [Server]   ::ExecGameTypeCfg {
+04/06 15:24:31 [Server]     map {
+04/06 15:24:31 [Server]       mapname de_inferno
+04/06 15:24:31 [Server]     }
+04/06 15:24:31 [Server]     launchoptions {
+04/06 15:24:31 [Server]       levelname de_inferno
+04/06 15:24:31 [Server]       mode dedicated
+04/06 15:24:31 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:24:31 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:24:31 [Server]       map de_inferno
+04/06 15:24:31 [Server]       mapgroup 
+04/06 15:24:31 [Server]       requires_attr 
+04/06 15:24:31 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:24:31 [Server]       requires_attr_reward 
+04/06 15:24:31 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:24:31 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:24:31 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:24:31 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:24:31 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:24:31 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:24:31 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:24:31 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:24:31 [Server]       ct_models {
+04/06 15:24:31 [Server]          ctm_sas
+04/06 15:24:31 [Server]          ctm_sas_variantA
+04/06 15:24:31 [Server]          ctm_sas_variantB
+04/06 15:24:31 [Server]          ctm_sas_variantC
+04/06 15:24:31 [Server]          ctm_sas_variantD
+04/06 15:24:31 [Server]       }
+04/06 15:24:31 [Server]       t_models {
+04/06 15:24:31 [Server]          tm_separatist
+04/06 15:24:31 [Server]          tm_separatist_variantA
+04/06 15:24:31 [Server]          tm_separatist_variantB
+04/06 15:24:31 [Server]          tm_separatist_variantC
+04/06 15:24:31 [Server]          tm_separatist_variantD
+04/06 15:24:31 [Server]       }
+04/06 15:24:31 [Server]     }
+04/06 15:24:31 [Server]   }
+04/06 15:24:31 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 15:24:31 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 15:24:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:24:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:32 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 15:24:32 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 15:24:32 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 15:24:32 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:24:32 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:24:32 [Server] Created physics for de_inferno
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 [Server] SV:  32 player server started
+04/06 15:24:32 [Server] SV:  addon='3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317'
+04/06 15:24:32 [MultiAddonManager] Steam API Activated
+04/06 15:24:32 [MultiAddonManager] Refreshing addons (3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317)
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3284309069 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 187002729 is not compatible with Source 2, skipping
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3560086317 is already mounted
+04/06 15:24:32 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 15:24:32 [HostStateManager] Host activate: Loading (de_inferno)
+04/06 15:25:00 [ServerLog] rcon from "26.43.61.19:55828": command "say pato"
+04/06 15:25:30 [ServerLog] rcon from "26.43.61.19:55858": command "css_plugins list"
+04/06 15:25:43 72.515625 UNEXPECTED LONG FRAME DETECTED: 20.81ms elapsed, 0.03ms sim time, 1 ticks, 4641..4641.
+04/06 15:25:52 81.500000 UNEXPECTED LONG FRAME DETECTED: 20.54ms elapsed, 0.06ms sim time, 1 ticks, 5216..5216.
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:26:02 ---
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_upper_l_twist1"
+04/06 15:24:30 [AnimResource] Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "chesthier_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "leg_l_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "leg_r_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "scapula_r"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_ct.vmdl: unable to find bone reference "leg_upper_l_twist1"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "chesthier_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_l_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_r_offset"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "scapula_r"
+04/06 15:24:30 [AnimResource] Model !embedded_sequence_data!characters/models/shared/animsets/animset_uiplayer.vmdl: unable to find bone reference "leg_upper_l_twist1"
+04/06 15:24:30 [AnimResource] Model models/props/crates/csgo_drop_crate_shadow.vmdl: sequence/animation name collision found "tools_preview"
+04/06 15:24:31 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:24:31 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:31 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/de_inferno/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:31 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 44.522141ms
+04/06 15:24:31 [Server] SV:  Spawn Server: de_inferno
+04/06 15:24:31 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:24:31 [Server]   ::ExecGameTypeCfg {
+04/06 15:24:31 [Server]     map {
+04/06 15:24:31 [Server]       mapname de_inferno
+04/06 15:24:31 [Server]     }
+04/06 15:24:31 [Server]     launchoptions {
+04/06 15:24:31 [Server]       levelname de_inferno
+04/06 15:24:31 [Server]       mode dedicated
+04/06 15:24:31 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:24:31 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:24:31 [Server]       map de_inferno
+04/06 15:24:31 [Server]       mapgroup 
+04/06 15:24:31 [Server]       requires_attr 
+04/06 15:24:31 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:24:31 [Server]       requires_attr_reward 
+04/06 15:24:31 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:24:31 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:24:31 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:24:31 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:24:31 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:24:31 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:24:31 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:24:31 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:24:31 [Server]       ct_models {
+04/06 15:24:31 [Server]          ctm_sas
+04/06 15:24:31 [Server]          ctm_sas_variantA
+04/06 15:24:31 [Server]          ctm_sas_variantB
+04/06 15:24:31 [Server]          ctm_sas_variantC
+04/06 15:24:31 [Server]          ctm_sas_variantD
+04/06 15:24:31 [Server]       }
+04/06 15:24:31 [Server]       t_models {
+04/06 15:24:31 [Server]          tm_separatist
+04/06 15:24:31 [Server]          tm_separatist_variantA
+04/06 15:24:31 [Server]          tm_separatist_variantB
+04/06 15:24:31 [Server]          tm_separatist_variantC
+04/06 15:24:31 [Server]          tm_separatist_variantD
+04/06 15:24:31 [Server]       }
+04/06 15:24:31 [Server]     }
+04/06 15:24:31 [Server]   }
+04/06 15:24:31 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+04/06 15:24:31 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+04/06 15:24:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+04/06 15:24:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:32 C:\buildworker\csgo_rel_win64\build\src\rendersystem\texturebase.cpp(3480):ResourceHandleToData( maps/prefabs/de_inferno/inferno_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+04/06 15:24:32 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+04/06 15:24:32 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+04/06 15:24:32 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+04/06 15:24:32 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:24:32 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+04/06 15:24:32 [Server] Created physics for de_inferno
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_01_a.vmdl) @{1744.46,1230.74,275.141}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{1887.22,1230.84,275.628}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2140.41,993.081,288.128}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_03_a.vmdl) @{2000.41,993.106,288.128}
+04/06 15:24:32 Cannot create physics for prop_physics "" (models/generic/plants/cress_plant_kit/cress_plant_02_a.vmdl) @{-124.153,-32.1779,157.938}
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+04/06 15:24:32 [Server] SV:  32 player server started
+04/06 15:24:32 [Server] SV:  addon='3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317'
+04/06 15:24:32 [MultiAddonManager] Steam API Activated
+04/06 15:24:32 [MultiAddonManager] Refreshing addons (3241525034,3244596709,3230015783,3163629484,3168265293,3284309069,3294889768,187002729,3560086317)
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3284309069 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 187002729 is not compatible with Source 2, skipping
+04/06 15:24:32 [MultiAddonManager] MountAddon: Addon 3560086317 is already mounted
+04/06 15:24:32 [Server] CSource2Server::GameServerSteamAPIActivated()
+04/06 15:24:32 [HostStateManager] Host activate: Loading (de_inferno)
+04/06 15:25:00 [ServerLog] rcon from "26.43.61.19:55828": command "say pato"
+04/06 15:25:30 [ServerLog] rcon from "26.43.61.19:55858": command "css_plugins list"
+04/06 15:25:43 72.515625 UNEXPECTED LONG FRAME DETECTED: 20.81ms elapsed, 0.03ms sim time, 1 ticks, 4641..4641.
+04/06 15:25:52 81.500000 UNEXPECTED LONG FRAME DETECTED: 20.54ms elapsed, 0.06ms sim time, 1 ticks, 5216..5216.
+
+----------------------------------------------------
+2026-04-06 15:26:25 - INFO - Iniciando SteamCMD (Atualização/Validação)...
+2026-04-06 15:28:45 - INFO - SteamCMD finalizado. Verificando Metamod...
+2026-04-06 15:28:45 - INFO - Injetando Metamod no gameinfo.gi...
+2026-04-06 15:28:45 - INFO - Metamod configurado com sucesso!
+2026-04-06 15:28:45 - INFO - === PROCESSO CONCLUÍDO COM SUCESSO ===
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:36:50 ---
+04/06 15:31:45 158.171875 UNEXPECTED LONG FRAME DETECTED: 24.31ms elapsed, 0.07ms sim time, 2 ticks, 10122..10123.
+04/06 15:32:07 180.125000 UNEXPECTED LONG FRAME DETECTED: 33.01ms elapsed, 0.05ms sim time, 1 ticks, 11528..11528.
+04/06 15:32:19 192.343750 UNEXPECTED LONG FRAME DETECTED: 23.91ms elapsed, 0.05ms sim time, 1 ticks, 12310..12310.
+04/06 15:32:19 192.375000 UNEXPECTED LONG FRAME DETECTED: 27.39ms elapsed, 0.06ms sim time, 1 ticks, 12312..12312.
+04/06 15:32:19 192.406250 UNEXPECTED LONG FRAME DETECTED: 25.37ms elapsed, 0.07ms sim time, 2 ticks, 12313..12314.
+04/06 15:32:25 198.078125 UNEXPECTED LONG FRAME DETECTED: 25.22ms elapsed, 0.18ms sim time, 1 ticks, 12677..12677.
+04/06 15:32:37 210.859375 UNEXPECTED LONG FRAME DETECTED: 19.24ms elapsed, 0.04ms sim time, 1 ticks, 13495..13495.
+04/06 15:32:39 212.093750 UNEXPECTED LONG FRAME DETECTED: 24.25ms elapsed, 0.06ms sim time, 1 ticks, 13574..13574.
+04/06 15:32:39 212.171875 UNEXPECTED LONG FRAME DETECTED: 19.96ms elapsed, 0.05ms sim time, 1 ticks, 13579..13579.
+04/06 15:32:47 220.984375 UNEXPECTED LONG FRAME DETECTED: 25.67ms elapsed, 0.07ms sim time, 1 ticks, 14143..14143.
+04/06 15:32:49 222.828125 UNEXPECTED LONG FRAME DETECTED: 21.11ms elapsed, 0.06ms sim time, 1 ticks, 14261..14261.
+04/06 15:33:00 233.968750 UNEXPECTED LONG FRAME DETECTED: 46.81ms elapsed, 0.05ms sim time, 1 ticks, 14974..14974.
+04/06 15:33:01 234.015625 UNEXPECTED LONG FRAME DETECTED: 32.57ms elapsed, 0.08ms sim time, 3 ticks, 14975..14977.
+04/06 15:33:08 241.906250 UNEXPECTED LONG FRAME DETECTED: 24.15ms elapsed, 0.05ms sim time, 1 ticks, 15482..15482.
+04/06 15:33:08 241.937500 UNEXPECTED LONG FRAME DETECTED: 19.93ms elapsed, 0.00ms sim time, 0 ticks, 15484..15484.
+04/06 15:33:08 241.968750 UNEXPECTED LONG FRAME DETECTED: 23.59ms elapsed, 0.02ms sim time, 1 ticks, 15486..15486.
+04/06 15:33:13 246.968750 UNEXPECTED LONG FRAME DETECTED: 20.93ms elapsed, 0.00ms sim time, 0 ticks, 15806..15806.
+04/06 15:33:20 253.421875 UNEXPECTED LONG FRAME DETECTED: 24.28ms elapsed, 0.05ms sim time, 1 ticks, 16219..16219.
+04/06 15:33:32 265.875000 UNEXPECTED LONG FRAME DETECTED: 23.10ms elapsed, 0.05ms sim time, 1 ticks, 17016..17016.
+04/06 15:33:44 278.015625 UNEXPECTED LONG FRAME DETECTED: 19.89ms elapsed, 0.05ms sim time, 1 ticks, 17793..17793.
+04/06 15:33:53 286.578125 UNEXPECTED LONG FRAME DETECTED: 23.08ms elapsed, 0.04ms sim time, 1 ticks, 18341..18341.
+04/06 15:33:53 286.609375 UNEXPECTED LONG FRAME DETECTED: 38.82ms elapsed, 0.08ms sim time, 2 ticks, 18342..18343.
+04/06 15:33:53 286.640625 UNEXPECTED LONG FRAME DETECTED: 20.56ms elapsed, 0.07ms sim time, 2 ticks, 18344..18345.
+04/06 15:33:58 291.531250 UNEXPECTED LONG FRAME DETECTED: 20.51ms elapsed, 0.06ms sim time, 1 ticks, 18658..18658.
+04/06 15:34:02 295.953125 UNEXPECTED LONG FRAME DETECTED: 23.24ms elapsed, 0.06ms sim time, 1 ticks, 18941..18941.
+04/06 15:34:02 295.984375 UNEXPECTED LONG FRAME DETECTED: 19.66ms elapsed, 0.07ms sim time, 2 ticks, 18942..18943.
+04/06 15:34:05 298.437500 UNEXPECTED LONG FRAME DETECTED: 19.39ms elapsed, 0.05ms sim time, 1 ticks, 19100..19100.
+04/06 15:34:11 304.406250 UNEXPECTED LONG FRAME DETECTED: 43.69ms elapsed, 0.05ms sim time, 1 ticks, 19482..19482.
+04/06 15:34:11 304.500000 UNEXPECTED LONG FRAME DETECTED: 21.35ms elapsed, 0.05ms sim time, 1 ticks, 19488..19488.
+04/06 15:34:15 308.531250 UNEXPECTED LONG FRAME DETECTED: 24.22ms elapsed, 0.06ms sim time, 1 ticks, 19746..19746.
+04/06 15:34:21 314.218750 UNEXPECTED LONG FRAME DETECTED: 37.96ms elapsed, 0.06ms sim time, 1 ticks, 20110..20110.
+04/06 15:34:21 314.343750 UNEXPECTED LONG FRAME DETECTED: 20.52ms elapsed, 0.78ms sim time, 1 ticks, 20118..20118.
+04/06 15:34:21 314.421875 UNEXPECTED LONG FRAME DETECTED: 36.80ms elapsed, 0.05ms sim time, 1 ticks, 20123..20123.
+04/06 15:34:32 325.671875 UNEXPECTED LONG FRAME DETECTED: 21.75ms elapsed, 0.07ms sim time, 1 ticks, 20843..20843.
+04/06 15:34:34 327.437500 UNEXPECTED LONG FRAME DETECTED: 22.84ms elapsed, 0.05ms sim time, 1 ticks, 20956..20956.
+04/06 15:34:34 327.453125 UNEXPECTED LONG FRAME DETECTED: 21.23ms elapsed, 0.06ms sim time, 1 ticks, 20957..20957.
+04/06 15:34:34 327.578125 UNEXPECTED LONG FRAME DETECTED: 33.13ms elapsed, 0.09ms sim time, 1 ticks, 20965..20965.
+04/06 15:34:34 327.609375 UNEXPECTED LONG FRAME DETECTED: 27.66ms elapsed, 0.08ms sim time, 2 ticks, 20966..20967.
+04/06 15:34:35 328.484375 UNEXPECTED LONG FRAME DETECTED: 21.30ms elapsed, 0.06ms sim time, 1 ticks, 21023..21023.
+04/06 15:34:35 328.609375 UNEXPECTED LONG FRAME DETECTED: 21.94ms elapsed, 0.07ms sim time, 1 ticks, 21031..21031.
+04/06 15:34:35 328.625000 UNEXPECTED LONG FRAME DETECTED: 24.29ms elapsed, 0.09ms sim time, 1 ticks, 21032..21032.
+04/06 15:34:35 328.703125 UNEXPECTED LONG FRAME DETECTED: 22.64ms elapsed, 0.05ms sim time, 1 ticks, 21037..21037.
+04/06 15:34:36 329.109375 UNEXPECTED LONG FRAME DETECTED: 23.74ms elapsed, 0.04ms sim time, 1 ticks, 21063..21063.
+04/06 15:34:36 329.250000 UNEXPECTED LONG FRAME DETECTED: 19.79ms elapsed, 0.08ms sim time, 1 ticks, 21072..21072.
+04/06 15:34:36 329.468750 UNEXPECTED LONG FRAME DETECTED: 20.23ms elapsed, 0.07ms sim time, 1 ticks, 21086..21086.
+04/06 15:34:36 329.625000 UNEXPECTED LONG FRAME DETECTED: 20.89ms elapsed, 0.07ms sim time, 1 ticks, 21096..21096.
+04/06 15:34:47 340.640625 UNEXPECTED LONG FRAME DETECTED: 53.54ms elapsed, 0.06ms sim time, 1 ticks, 21801..21801.
+04/06 15:34:47 340.718750 UNEXPECTED LONG FRAME DETECTED: 20.92ms elapsed, 0.06ms sim time, 1 ticks, 21806..21806.
+04/06 15:34:52 345.312500 UNEXPECTED LONG FRAME DETECTED: 21.90ms elapsed, 0.05ms sim time, 1 ticks, 22100..22100.
+04/06 15:34:56 350.000000 UNEXPECTED LONG FRAME DETECTED: 36.34ms elapsed, 0.07ms sim time, 1 ticks, 22400..22400.
+04/06 15:34:57 350.031250 UNEXPECTED LONG FRAME DETECTED: 26.74ms elapsed, 0.07ms sim time, 2 ticks, 22401..22402.
+04/06 15:34:59 352.640625 UNEXPECTED LONG FRAME DETECTED: 19.83ms elapsed, 0.05ms sim time, 1 ticks, 22569..22569.
+04/06 15:34:59 352.671875 UNEXPECTED LONG FRAME DETECTED: 20.14ms elapsed, 0.21ms sim time, 1 ticks, 22571..22571.
+04/06 15:35:04 357.937500 UNEXPECTED LONG FRAME DETECTED: 28.73ms elapsed, 0.05ms sim time, 1 ticks, 22908..22908.
+04/06 15:35:04 358.015625 UNEXPECTED LONG FRAME DETECTED: 19.24ms elapsed, 0.06ms sim time, 1 ticks, 22913..22913.
+04/06 15:35:05 358.062500 UNEXPECTED LONG FRAME DETECTED: 20.92ms elapsed, 0.05ms sim time, 1 ticks, 22916..22916.
+04/06 15:35:07 360.375000 UNEXPECTED LONG FRAME DETECTED: 25.78ms elapsed, 0.05ms sim time, 1 ticks, 23064..23064.
+04/06 15:35:07 360.421875 UNEXPECTED LONG FRAME DETECTED: 19.19ms elapsed, 0.05ms sim time, 1 ticks, 23067..23067.
+04/06 15:35:07 360.953125 UNEXPECTED LONG FRAME DETECTED: 20.36ms elapsed, 0.07ms sim time, 1 ticks, 23101..23101.
+04/06 15:35:08 361.812500 UNEXPECTED LONG FRAME DETECTED: 40.66ms elapsed, 0.05ms sim time, 1 ticks, 23156..23156.
+04/06 15:35:08 361.843750 UNEXPECTED LONG FRAME DETECTED: 19.28ms elapsed, 0.09ms sim time, 2 ticks, 23157..23158.
+04/06 15:35:08 361.875000 UNEXPECTED LONG FRAME DETECTED: 30.24ms elapsed, 0.02ms sim time, 1 ticks, 23160..23160.
+04/06 15:35:16 369.531250 UNEXPECTED LONG FRAME DETECTED: 20.24ms elapsed, 0.06ms sim time, 1 ticks, 23650..23650.
+04/06 15:35:21 374.921875 UNEXPECTED LONG FRAME DETECTED: 19.48ms elapsed, 0.05ms sim time, 1 ticks, 23995..23995.
+04/06 15:35:23 376.125000 UNEXPECTED LONG FRAME DETECTED: 139.49ms elapsed, 0.04ms sim time, 1 ticks, 24072..24072.
+04/06 15:35:23 376.250000 UNEXPECTED LONG FRAME DETECTED: 24.85ms elapsed, 0.05ms sim time, 1 ticks, 24080..24080.
+04/06 15:35:25 377.984375 UNEXPECTED LONG FRAME DETECTED: 23.41ms elapsed, 0.06ms sim time, 1 ticks, 24191..24191.
+04/06 15:35:25 378.015625 UNEXPECTED LONG FRAME DETECTED: 19.20ms elapsed, 0.07ms sim time, 2 ticks, 24192..24193.
+04/06 15:35:29 382.546875 UNEXPECTED LONG FRAME DETECTED: 30.13ms elapsed, 0.05ms sim time, 1 ticks, 24483..24483.
+04/06 15:35:29 382.593750 UNEXPECTED LONG FRAME DETECTED: 20.06ms elapsed, 0.05ms sim time, 1 ticks, 24486..24486.
+04/06 15:35:31 384.937500 UNEXPECTED LONG FRAME DETECTED: 22.52ms elapsed, 0.04ms sim time, 1 ticks, 24636..24636.
+04/06 15:35:36 389.125000 UNEXPECTED LONG FRAME DETECTED: 20.35ms elapsed, 0.05ms sim time, 1 ticks, 24904..24904.
+04/06 15:35:37 390.515625 UNEXPECTED LONG FRAME DETECTED: 21.80ms elapsed, 0.05ms sim time, 1 ticks, 24993..24993.
+04/06 15:35:37 390.562500 UNEXPECTED LONG FRAME DETECTED: 25.76ms elapsed, 0.05ms sim time, 1 ticks, 24996..24996.
+04/06 15:35:49 402.109375 UNEXPECTED LONG FRAME DETECTED: 21.76ms elapsed, 0.04ms sim time, 1 ticks, 25735..25735.
+04/06 15:35:54 407.250000 UNEXPECTED LONG FRAME DETECTED: 19.67ms elapsed, 0.06ms sim time, 1 ticks, 26064..26064.
+04/06 15:35:54 407.281250 UNEXPECTED LONG FRAME DETECTED: 27.26ms elapsed, 0.04ms sim time, 1 ticks, 26066..26066.
+04/06 15:35:54 407.312500 UNEXPECTED LONG FRAME DETECTED: 23.87ms elapsed, 0.07ms sim time, 2 ticks, 26067..26068.
+04/06 15:35:58 411.296875 UNEXPECTED LONG FRAME DETECTED: 19.75ms elapsed, 0.06ms sim time, 1 ticks, 26323..26323.
+04/06 15:35:58 411.437500 UNEXPECTED LONG FRAME DETECTED: 26.80ms elapsed, 0.05ms sim time, 1 ticks, 26332..26332.
+04/06 15:36:00 413.062500 UNEXPECTED LONG FRAME DETECTED: 25.42ms elapsed, 0.05ms sim time, 1 ticks, 26436..26436.
+04/06 15:36:05 418.187500 UNEXPECTED LONG FRAME DETECTED: 19.30ms elapsed, 0.05ms sim time, 1 ticks, 26764..26764.
+04/06 15:36:07 420.500000 UNEXPECTED LONG FRAME DETECTED: 64.37ms elapsed, 0.06ms sim time, 1 ticks, 26912..26912.
+04/06 15:36:14 427.546875 UNEXPECTED LONG FRAME DETECTED: 19.89ms elapsed, 0.05ms sim time, 1 ticks, 27363..27363.
+04/06 15:36:16 429.703125 UNEXPECTED LONG FRAME DETECTED: 20.18ms elapsed, 0.05ms sim time, 1 ticks, 27501..27501.
+04/06 15:36:16 429.781250 UNEXPECTED LONG FRAME DETECTED: 21.25ms elapsed, 0.05ms sim time, 1 ticks, 27506..27506.
+04/06 15:36:25 438.453125 UNEXPECTED LONG FRAME DETECTED: 29.30ms elapsed, 0.06ms sim time, 1 ticks, 28061..28061.
+04/06 15:36:25 438.484375 UNEXPECTED LONG FRAME DETECTED: 19.72ms elapsed, 0.11ms sim time, 2 ticks, 28062..28063.
+04/06 15:36:25 438.500000 UNEXPECTED LONG FRAME DETECTED: 31.00ms elapsed, 0.17ms sim time, 1 ticks, 28064..28064.
+04/06 15:36:29 442.343750 UNEXPECTED LONG FRAME DETECTED: 25.30ms elapsed, 0.05ms sim time, 1 ticks, 28310..28310.
+04/06 15:36:29 442.359375 UNEXPECTED LONG FRAME DETECTED: 22.71ms elapsed, 0.06ms sim time, 1 ticks, 28311..28311.
+04/06 15:36:29 442.390625 UNEXPECTED LONG FRAME DETECTED: 19.77ms elapsed, 0.09ms sim time, 2 ticks, 28312..28313.
+04/06 15:36:29 442.453125 UNEXPECTED LONG FRAME DETECTED: 19.32ms elapsed, 0.05ms sim time, 1 ticks, 28317..28317.
+04/06 15:36:29 442.500000 UNEXPECTED LONG FRAME DETECTED: 25.91ms elapsed, 0.06ms sim time, 1 ticks, 28320..28320.
+04/06 15:36:29 442.531250 UNEXPECTED LONG FRAME DETECTED: 26.32ms elapsed, 0.08ms sim time, 2 ticks, 28321..28322.
+04/06 15:36:29 442.562500 UNEXPECTED LONG FRAME DETECTED: 22.94ms elapsed, 0.10ms sim time, 1 ticks, 28324..28324.
+04/06 15:36:29 442.609375 UNEXPECTED LONG FRAME DETECTED: 20.08ms elapsed, 0.00ms sim time, 0 ticks, 28327..28327.
+04/06 15:36:29 442.640625 UNEXPECTED LONG FRAME DETECTED: 22.52ms elapsed, 0.00ms sim time, 0 ticks, 28329..28329.
+04/06 15:36:30 443.250000 UNEXPECTED LONG FRAME DETECTED: 38.67ms elapsed, 0.07ms sim time, 1 ticks, 28368..28368.
+04/06 15:36:38 451.359375 UNEXPECTED LONG FRAME DETECTED: 24.90ms elapsed, 0.03ms sim time, 1 ticks, 28887..28887.
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:48:23 ---
+04/06 15:48:11 527.781250 UNEXPECTED LONG FRAME DETECTED: 20.42ms elapsed, 0.06ms sim time, 1 ticks, 33778..33778.
+04/06 15:48:11 527.812500 UNEXPECTED LONG FRAME DETECTED: 27.53ms elapsed, 0.00ms sim time, 0 ticks, 33780..33780.
+04/06 15:48:11 527.906250 UNEXPECTED LONG FRAME DETECTED: 21.00ms elapsed, 0.05ms sim time, 1 ticks, 33786..33786.
+04/06 15:48:12 527.953125 UNEXPECTED LONG FRAME DETECTED: 252.23ms elapsed, 0.08ms sim time, 1 ticks, 33789..33789.
+04/06 15:48:13 528.046875 UNEXPECTED LONG FRAME DETECTED: 905.69ms elapsed, 0.28ms sim time, 6 ticks, 33790..33795.
+04/06 15:48:13 528.218750 UNEXPECTED LONG FRAME DETECTED: 23.18ms elapsed, 0.06ms sim time, 1 ticks, 33806..33806.
+04/06 15:48:13 528.250000 UNEXPECTED LONG FRAME DETECTED: 26.27ms elapsed, 0.08ms sim time, 1 ticks, 33808..33808.
+04/06 15:48:13 528.281250 UNEXPECTED LONG FRAME DETECTED: 23.33ms elapsed, 0.08ms sim time, 1 ticks, 33810..33810.
+04/06 15:48:13 528.328125 UNEXPECTED LONG FRAME DETECTED: 21.61ms elapsed, 0.06ms sim time, 1 ticks, 33813..33813.
+04/06 15:48:13 528.359375 UNEXPECTED LONG FRAME DETECTED: 21.70ms elapsed, 0.12ms sim time, 2 ticks, 33814..33815.
+04/06 15:48:13 528.375000 UNEXPECTED LONG FRAME DETECTED: 81.72ms elapsed, 0.04ms sim time, 1 ticks, 33816..33816.
+04/06 15:48:13 528.453125 UNEXPECTED LONG FRAME DETECTED: 38.54ms elapsed, 0.17ms sim time, 5 ticks, 33817..33821.
+04/06 15:48:13 528.500000 UNEXPECTED LONG FRAME DETECTED: 22.00ms elapsed, 0.11ms sim time, 3 ticks, 33822..33824.
+04/06 15:48:13 528.531250 UNEXPECTED LONG FRAME DETECTED: 40.60ms elapsed, 0.05ms sim time, 1 ticks, 33826..33826.
+04/06 15:48:13 528.593750 UNEXPECTED LONG FRAME DETECTED: 40.56ms elapsed, 0.07ms sim time, 1 ticks, 33830..33830.
+04/06 15:48:13 528.656250 UNEXPECTED LONG FRAME DETECTED: 69.88ms elapsed, 0.06ms sim time, 1 ticks, 33834..33834.
+04/06 15:48:13 528.734375 UNEXPECTED LONG FRAME DETECTED: 33.30ms elapsed, 0.06ms sim time, 1 ticks, 33839..33839.
+04/06 15:48:14 528.781250 UNEXPECTED LONG FRAME DETECTED: 1035.53ms elapsed, 0.08ms sim time, 3 ticks, 33840..33842.
+04/06 15:48:14 528.906250 UNEXPECTED LONG FRAME DETECTED: 21.68ms elapsed, 0.06ms sim time, 1 ticks, 33850..33850.
+04/06 15:48:14 528.953125 UNEXPECTED LONG FRAME DETECTED: 35.68ms elapsed, 0.51ms sim time, 1 ticks, 33853..33853.
+04/06 15:48:14 528.984375 UNEXPECTED LONG FRAME DETECTED: 34.43ms elapsed, 0.10ms sim time, 2 ticks, 33854..33855.
+04/06 15:48:14 529.031250 UNEXPECTED LONG FRAME DETECTED: 23.43ms elapsed, 0.06ms sim time, 1 ticks, 33858..33858.
+04/06 15:48:15 529.093750 UNEXPECTED LONG FRAME DETECTED: 19.21ms elapsed, 0.00ms sim time, 0 ticks, 33862..33862.
+04/06 15:48:15 529.234375 UNEXPECTED LONG FRAME DETECTED: 28.33ms elapsed, 0.00ms sim time, 0 ticks, 33871..33871.
+04/06 15:48:15 529.343750 UNEXPECTED LONG FRAME DETECTED: 21.24ms elapsed, 0.00ms sim time, 0 ticks, 33878..33878.
+04/06 15:48:15 529.375000 UNEXPECTED LONG FRAME DETECTED: 19.82ms elapsed, 0.13ms sim time, 2 ticks, 33879..33880.
+04/06 15:48:15 529.406250 UNEXPECTED LONG FRAME DETECTED: 20.93ms elapsed, 0.06ms sim time, 1 ticks, 33882..33882.
+04/06 15:48:15 529.453125 UNEXPECTED LONG FRAME DETECTED: 22.30ms elapsed, 0.06ms sim time, 1 ticks, 33885..33885.
+04/06 15:48:15 529.500000 UNEXPECTED LONG FRAME DETECTED: 21.40ms elapsed, 0.07ms sim time, 1 ticks, 33888..33888.
+04/06 15:48:15 529.531250 UNEXPECTED LONG FRAME DETECTED: 29.23ms elapsed, 0.20ms sim time, 1 ticks, 33890..33890.
+04/06 15:48:15 529.578125 UNEXPECTED LONG FRAME DETECTED: 19.56ms elapsed, 0.11ms sim time, 1 ticks, 33893..33893.
+04/06 15:48:15 529.750000 UNEXPECTED LONG FRAME DETECTED: 26.76ms elapsed, 0.13ms sim time, 1 ticks, 33904..33904.
+04/06 15:48:15 529.781250 UNEXPECTED LONG FRAME DETECTED: 50.22ms elapsed, 0.08ms sim time, 2 ticks, 33905..33906.
+04/06 15:48:15 529.828125 UNEXPECTED LONG FRAME DETECTED: 19.19ms elapsed, 0.11ms sim time, 3 ticks, 33907..33909.
+04/06 15:48:15 529.906250 UNEXPECTED LONG FRAME DETECTED: 23.37ms elapsed, 0.07ms sim time, 1 ticks, 33914..33914.
+04/06 15:48:16 530.109375 UNEXPECTED LONG FRAME DETECTED: 41.78ms elapsed, 0.06ms sim time, 1 ticks, 33927..33927.
+04/06 15:48:16 530.203125 UNEXPECTED LONG FRAME DETECTED: 61.75ms elapsed, 0.07ms sim time, 1 ticks, 33933..33933.
+04/06 15:48:16 530.281250 UNEXPECTED LONG FRAME DETECTED: 297.83ms elapsed, 0.46ms sim time, 1 ticks, 33938..33938.
+04/06 15:48:17 530.375000 UNEXPECTED LONG FRAME DETECTED: 1329.26ms elapsed, 0.24ms sim time, 6 ticks, 33939..33944.
+04/06 15:48:18 530.562500 UNEXPECTED LONG FRAME DETECTED: 109.42ms elapsed, 0.08ms sim time, 1 ticks, 33956..33956.
+04/06 15:48:18 530.671875 UNEXPECTED LONG FRAME DETECTED: 107.80ms elapsed, 0.02ms sim time, 1 ticks, 33963..33963.
+04/06 15:48:18 530.781250 UNEXPECTED LONG FRAME DETECTED: 19.80ms elapsed, 0.28ms sim time, 7 ticks, 33964..33970.
+04/06 15:48:18 530.796875 UNEXPECTED LONG FRAME DETECTED: 49.42ms elapsed, 0.06ms sim time, 1 ticks, 33971..33971.
+04/06 15:48:18 530.875000 UNEXPECTED LONG FRAME DETECTED: 19.46ms elapsed, 0.07ms sim time, 1 ticks, 33976..33976.
+04/06 15:48:18 530.906250 UNEXPECTED LONG FRAME DETECTED: 19.30ms elapsed, 0.06ms sim time, 1 ticks, 33978..33978.
+04/06 15:48:18 530.984375 UNEXPECTED LONG FRAME DETECTED: 19.75ms elapsed, 2.39ms sim time, 1 ticks, 33983..33983.
+04/06 15:48:18 531.000000 UNEXPECTED LONG FRAME DETECTED: 126.50ms elapsed, 0.06ms sim time, 1 ticks, 33984..33984.
+04/06 15:48:18 531.187500 UNEXPECTED LONG FRAME DETECTED: 23.09ms elapsed, 0.07ms sim time, 1 ticks, 33996..33996.
+04/06 15:48:18 531.234375 UNEXPECTED LONG FRAME DETECTED: 20.09ms elapsed, 0.08ms sim time, 1 ticks, 33999..33999.
+04/06 15:48:18 531.312500 UNEXPECTED LONG FRAME DETECTED: 25.55ms elapsed, 0.05ms sim time, 1 ticks, 34004..34004.
+04/06 15:48:18 531.390625 UNEXPECTED LONG FRAME DETECTED: 24.29ms elapsed, 0.08ms sim time, 1 ticks, 34009..34009.
+04/06 15:48:18 531.437500 UNEXPECTED LONG FRAME DETECTED: 19.36ms elapsed, 0.05ms sim time, 1 ticks, 34012..34012.
+04/06 15:48:18 531.484375 UNEXPECTED LONG FRAME DETECTED: 19.58ms elapsed, 0.05ms sim time, 1 ticks, 34015..34015.
+04/06 15:48:18 531.562500 UNEXPECTED LONG FRAME DETECTED: 22.10ms elapsed, 0.07ms sim time, 1 ticks, 34020..34020.
+04/06 15:48:19 531.687500 UNEXPECTED LONG FRAME DETECTED: 30.47ms elapsed, 0.07ms sim time, 1 ticks, 34028..34028.
+04/06 15:48:19 531.765625 UNEXPECTED LONG FRAME DETECTED: 235.13ms elapsed, 0.05ms sim time, 1 ticks, 34033..34033.
+04/06 15:48:19 531.890625 UNEXPECTED LONG FRAME DETECTED: 25.63ms elapsed, 0.08ms sim time, 1 ticks, 34041..34041.
+04/06 15:48:19 531.984375 UNEXPECTED LONG FRAME DETECTED: 27.14ms elapsed, 0.07ms sim time, 1 ticks, 34047..34047.
+04/06 15:48:19 532.093750 UNEXPECTED LONG FRAME DETECTED: 21.14ms elapsed, 0.07ms sim time, 1 ticks, 34054..34054.
+04/06 15:48:19 532.343750 UNEXPECTED LONG FRAME DETECTED: 22.10ms elapsed, 0.12ms sim time, 1 ticks, 34070..34070.
+04/06 15:48:20 532.500000 UNEXPECTED LONG FRAME DETECTED: 47.24ms elapsed, 0.05ms sim time, 1 ticks, 34080..34080.
+04/06 15:48:20 532.546875 UNEXPECTED LONG FRAME DETECTED: 95.25ms elapsed, 0.11ms sim time, 3 ticks, 34081..34083.
+04/06 15:48:20 532.640625 UNEXPECTED LONG FRAME DETECTED: 225.14ms elapsed, 0.10ms sim time, 6 ticks, 34084..34089.
+04/06 15:48:20 532.734375 UNEXPECTED LONG FRAME DETECTED: 105.58ms elapsed, 0.15ms sim time, 6 ticks, 34090..34095.
+04/06 15:48:20 532.843750 UNEXPECTED LONG FRAME DETECTED: 162.97ms elapsed, 0.42ms sim time, 7 ticks, 34096..34102.
+04/06 15:48:20 532.937500 UNEXPECTED LONG FRAME DETECTED: 38.97ms elapsed, 0.12ms sim time, 6 ticks, 34103..34108.
+04/06 15:48:20 533.031250 UNEXPECTED LONG FRAME DETECTED: 60.30ms elapsed, 0.00ms sim time, 0 ticks, 34114..34114.
+04/06 15:48:20 533.203125 UNEXPECTED LONG FRAME DETECTED: 19.78ms elapsed, 0.00ms sim time, 0 ticks, 34125..34125.
+04/06 15:48:21 533.312500 UNEXPECTED LONG FRAME DETECTED: 42.24ms elapsed, 0.05ms sim time, 1 ticks, 34132..34132.
+04/06 15:48:21 533.359375 UNEXPECTED LONG FRAME DETECTED: 22.98ms elapsed, 0.10ms sim time, 3 ticks, 34133..34135.
+04/06 15:48:21 533.390625 UNEXPECTED LONG FRAME DETECTED: 20.45ms elapsed, 0.06ms sim time, 1 ticks, 34137..34137.
+04/06 15:48:21 533.500000 UNEXPECTED LONG FRAME DETECTED: 24.80ms elapsed, 0.07ms sim time, 1 ticks, 34144..34144.
+04/06 15:48:21 533.593750 UNEXPECTED LONG FRAME DETECTED: 54.89ms elapsed, 0.13ms sim time, 1 ticks, 34150..34150.
+04/06 15:48:21 533.656250 UNEXPECTED LONG FRAME DETECTED: 27.45ms elapsed, 0.15ms sim time, 1 ticks, 34154..34154.
+04/06 15:48:21 533.703125 UNEXPECTED LONG FRAME DETECTED: 24.76ms elapsed, 0.80ms sim time, 1 ticks, 34157..34157.
+04/06 15:48:21 533.750000 UNEXPECTED LONG FRAME DETECTED: 20.12ms elapsed, 0.07ms sim time, 1 ticks, 34160..34160.
+04/06 15:48:21 533.828125 UNEXPECTED LONG FRAME DETECTED: 22.13ms elapsed, 0.10ms sim time, 1 ticks, 34165..34165.
+04/06 15:48:21 533.953125 UNEXPECTED LONG FRAME DETECTED: 25.64ms elapsed, 0.24ms sim time, 1 ticks, 34173..34173.
+04/06 15:48:21 533.984375 UNEXPECTED LONG FRAME DETECTED: 19.39ms elapsed, 0.33ms sim time, 2 ticks, 34174..34175.
+04/06 15:48:21 534.046875 UNEXPECTED LONG FRAME DETECTED: 24.07ms elapsed, 0.06ms sim time, 1 ticks, 34179..34179.
+04/06 15:48:21 534.125000 UNEXPECTED LONG FRAME DETECTED: 32.77ms elapsed, 0.06ms sim time, 1 ticks, 34184..34184.
+04/06 15:48:21 534.171875 UNEXPECTED LONG FRAME DETECTED: 21.64ms elapsed, 0.07ms sim time, 1 ticks, 34187..34187.
+04/06 15:48:21 534.234375 UNEXPECTED LONG FRAME DETECTED: 41.74ms elapsed, 0.09ms sim time, 1 ticks, 34191..34191.
+04/06 15:48:22 534.312500 UNEXPECTED LONG FRAME DETECTED: 33.09ms elapsed, 0.00ms sim time, 0 ticks, 34196..34196.
+04/06 15:48:22 534.468750 UNEXPECTED LONG FRAME DETECTED: 28.85ms elapsed, 0.07ms sim time, 1 ticks, 34206..34206.
+04/06 15:48:22 534.500000 UNEXPECTED LONG FRAME DETECTED: 20.40ms elapsed, 0.08ms sim time, 1 ticks, 34208..34208.
+04/06 15:48:22 534.531250 UNEXPECTED LONG FRAME DETECTED: 22.70ms elapsed, 0.00ms sim time, 0 ticks, 34210..34210.
+04/06 15:48:22 534.578125 UNEXPECTED LONG FRAME DETECTED: 34.77ms elapsed, 0.02ms sim time, 1 ticks, 34213..34213.
+04/06 15:48:22 534.609375 UNEXPECTED LONG FRAME DETECTED: 19.81ms elapsed, 0.20ms sim time, 2 ticks, 34214..34215.
+04/06 15:48:22 534.656250 UNEXPECTED LONG FRAME DETECTED: 25.14ms elapsed, 0.00ms sim time, 0 ticks, 34218..34218.
+04/06 15:48:22 534.703125 UNEXPECTED LONG FRAME DETECTED: 23.27ms elapsed, 0.06ms sim time, 1 ticks, 34221..34221.
+04/06 15:48:22 534.781250 UNEXPECTED LONG FRAME DETECTED: 21.09ms elapsed, 0.06ms sim time, 1 ticks, 34226..34226.
+04/06 15:48:22 534.812500 UNEXPECTED LONG FRAME DETECTED: 35.92ms elapsed, 0.08ms sim time, 2 ticks, 34227..34228.
+04/06 15:48:22 534.859375 UNEXPECTED LONG FRAME DETECTED: 34.65ms elapsed, 0.10ms sim time, 1 ticks, 34231..34231.
+04/06 15:48:22 535.046875 UNEXPECTED LONG FRAME DETECTED: 22.98ms elapsed, 0.06ms sim time, 1 ticks, 34243..34243.
+04/06 15:48:22 535.156250 UNEXPECTED LONG FRAME DETECTED: 26.25ms elapsed, 0.07ms sim time, 1 ticks, 34250..34250.
+04/06 15:48:22 535.203125 UNEXPECTED LONG FRAME DETECTED: 27.02ms elapsed, 0.06ms sim time, 1 ticks, 34253..34253.
+04/06 15:48:22 535.250000 UNEXPECTED LONG FRAME DETECTED: 29.95ms elapsed, 0.06ms sim time, 1 ticks, 34256..34256.
+04/06 15:48:23 535.281250 UNEXPECTED LONG FRAME DETECTED: 21.42ms elapsed, 0.06ms sim time, 1 ticks, 34258..34258.
+04/06 15:48:23 535.421875 UNEXPECTED LONG FRAME DETECTED: 54.80ms elapsed, 0.00ms sim time, 0 ticks, 34267..34267.
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:48:38 ---
+04/06 15:48:11 527.812500 UNEXPECTED LONG FRAME DETECTED: 27.53ms elapsed, 0.00ms sim time, 0 ticks, 33780..33780.
+04/06 15:48:11 527.906250 UNEXPECTED LONG FRAME DETECTED: 21.00ms elapsed, 0.05ms sim time, 1 ticks, 33786..33786.
+04/06 15:48:12 527.953125 UNEXPECTED LONG FRAME DETECTED: 252.23ms elapsed, 0.08ms sim time, 1 ticks, 33789..33789.
+04/06 15:48:13 528.046875 UNEXPECTED LONG FRAME DETECTED: 905.69ms elapsed, 0.28ms sim time, 6 ticks, 33790..33795.
+04/06 15:48:13 528.218750 UNEXPECTED LONG FRAME DETECTED: 23.18ms elapsed, 0.06ms sim time, 1 ticks, 33806..33806.
+04/06 15:48:13 528.250000 UNEXPECTED LONG FRAME DETECTED: 26.27ms elapsed, 0.08ms sim time, 1 ticks, 33808..33808.
+04/06 15:48:13 528.281250 UNEXPECTED LONG FRAME DETECTED: 23.33ms elapsed, 0.08ms sim time, 1 ticks, 33810..33810.
+04/06 15:48:13 528.328125 UNEXPECTED LONG FRAME DETECTED: 21.61ms elapsed, 0.06ms sim time, 1 ticks, 33813..33813.
+04/06 15:48:13 528.359375 UNEXPECTED LONG FRAME DETECTED: 21.70ms elapsed, 0.12ms sim time, 2 ticks, 33814..33815.
+04/06 15:48:13 528.375000 UNEXPECTED LONG FRAME DETECTED: 81.72ms elapsed, 0.04ms sim time, 1 ticks, 33816..33816.
+04/06 15:48:13 528.453125 UNEXPECTED LONG FRAME DETECTED: 38.54ms elapsed, 0.17ms sim time, 5 ticks, 33817..33821.
+04/06 15:48:13 528.500000 UNEXPECTED LONG FRAME DETECTED: 22.00ms elapsed, 0.11ms sim time, 3 ticks, 33822..33824.
+04/06 15:48:13 528.531250 UNEXPECTED LONG FRAME DETECTED: 40.60ms elapsed, 0.05ms sim time, 1 ticks, 33826..33826.
+04/06 15:48:13 528.593750 UNEXPECTED LONG FRAME DETECTED: 40.56ms elapsed, 0.07ms sim time, 1 ticks, 33830..33830.
+04/06 15:48:13 528.656250 UNEXPECTED LONG FRAME DETECTED: 69.88ms elapsed, 0.06ms sim time, 1 ticks, 33834..33834.
+04/06 15:48:13 528.734375 UNEXPECTED LONG FRAME DETECTED: 33.30ms elapsed, 0.06ms sim time, 1 ticks, 33839..33839.
+04/06 15:48:14 528.781250 UNEXPECTED LONG FRAME DETECTED: 1035.53ms elapsed, 0.08ms sim time, 3 ticks, 33840..33842.
+04/06 15:48:14 528.906250 UNEXPECTED LONG FRAME DETECTED: 21.68ms elapsed, 0.06ms sim time, 1 ticks, 33850..33850.
+04/06 15:48:14 528.953125 UNEXPECTED LONG FRAME DETECTED: 35.68ms elapsed, 0.51ms sim time, 1 ticks, 33853..33853.
+04/06 15:48:14 528.984375 UNEXPECTED LONG FRAME DETECTED: 34.43ms elapsed, 0.10ms sim time, 2 ticks, 33854..33855.
+04/06 15:48:14 529.031250 UNEXPECTED LONG FRAME DETECTED: 23.43ms elapsed, 0.06ms sim time, 1 ticks, 33858..33858.
+04/06 15:48:15 529.093750 UNEXPECTED LONG FRAME DETECTED: 19.21ms elapsed, 0.00ms sim time, 0 ticks, 33862..33862.
+04/06 15:48:15 529.234375 UNEXPECTED LONG FRAME DETECTED: 28.33ms elapsed, 0.00ms sim time, 0 ticks, 33871..33871.
+04/06 15:48:15 529.343750 UNEXPECTED LONG FRAME DETECTED: 21.24ms elapsed, 0.00ms sim time, 0 ticks, 33878..33878.
+04/06 15:48:15 529.375000 UNEXPECTED LONG FRAME DETECTED: 19.82ms elapsed, 0.13ms sim time, 2 ticks, 33879..33880.
+04/06 15:48:15 529.406250 UNEXPECTED LONG FRAME DETECTED: 20.93ms elapsed, 0.06ms sim time, 1 ticks, 33882..33882.
+04/06 15:48:15 529.453125 UNEXPECTED LONG FRAME DETECTED: 22.30ms elapsed, 0.06ms sim time, 1 ticks, 33885..33885.
+04/06 15:48:15 529.500000 UNEXPECTED LONG FRAME DETECTED: 21.40ms elapsed, 0.07ms sim time, 1 ticks, 33888..33888.
+04/06 15:48:15 529.531250 UNEXPECTED LONG FRAME DETECTED: 29.23ms elapsed, 0.20ms sim time, 1 ticks, 33890..33890.
+04/06 15:48:15 529.578125 UNEXPECTED LONG FRAME DETECTED: 19.56ms elapsed, 0.11ms sim time, 1 ticks, 33893..33893.
+04/06 15:48:15 529.750000 UNEXPECTED LONG FRAME DETECTED: 26.76ms elapsed, 0.13ms sim time, 1 ticks, 33904..33904.
+04/06 15:48:15 529.781250 UNEXPECTED LONG FRAME DETECTED: 50.22ms elapsed, 0.08ms sim time, 2 ticks, 33905..33906.
+04/06 15:48:15 529.828125 UNEXPECTED LONG FRAME DETECTED: 19.19ms elapsed, 0.11ms sim time, 3 ticks, 33907..33909.
+04/06 15:48:15 529.906250 UNEXPECTED LONG FRAME DETECTED: 23.37ms elapsed, 0.07ms sim time, 1 ticks, 33914..33914.
+04/06 15:48:16 530.109375 UNEXPECTED LONG FRAME DETECTED: 41.78ms elapsed, 0.06ms sim time, 1 ticks, 33927..33927.
+04/06 15:48:16 530.203125 UNEXPECTED LONG FRAME DETECTED: 61.75ms elapsed, 0.07ms sim time, 1 ticks, 33933..33933.
+04/06 15:48:16 530.281250 UNEXPECTED LONG FRAME DETECTED: 297.83ms elapsed, 0.46ms sim time, 1 ticks, 33938..33938.
+04/06 15:48:17 530.375000 UNEXPECTED LONG FRAME DETECTED: 1329.26ms elapsed, 0.24ms sim time, 6 ticks, 33939..33944.
+04/06 15:48:18 530.562500 UNEXPECTED LONG FRAME DETECTED: 109.42ms elapsed, 0.08ms sim time, 1 ticks, 33956..33956.
+04/06 15:48:18 530.671875 UNEXPECTED LONG FRAME DETECTED: 107.80ms elapsed, 0.02ms sim time, 1 ticks, 33963..33963.
+04/06 15:48:18 530.781250 UNEXPECTED LONG FRAME DETECTED: 19.80ms elapsed, 0.28ms sim time, 7 ticks, 33964..33970.
+04/06 15:48:18 530.796875 UNEXPECTED LONG FRAME DETECTED: 49.42ms elapsed, 0.06ms sim time, 1 ticks, 33971..33971.
+04/06 15:48:18 530.875000 UNEXPECTED LONG FRAME DETECTED: 19.46ms elapsed, 0.07ms sim time, 1 ticks, 33976..33976.
+04/06 15:48:18 530.906250 UNEXPECTED LONG FRAME DETECTED: 19.30ms elapsed, 0.06ms sim time, 1 ticks, 33978..33978.
+04/06 15:48:18 530.984375 UNEXPECTED LONG FRAME DETECTED: 19.75ms elapsed, 2.39ms sim time, 1 ticks, 33983..33983.
+04/06 15:48:18 531.000000 UNEXPECTED LONG FRAME DETECTED: 126.50ms elapsed, 0.06ms sim time, 1 ticks, 33984..33984.
+04/06 15:48:18 531.187500 UNEXPECTED LONG FRAME DETECTED: 23.09ms elapsed, 0.07ms sim time, 1 ticks, 33996..33996.
+04/06 15:48:18 531.234375 UNEXPECTED LONG FRAME DETECTED: 20.09ms elapsed, 0.08ms sim time, 1 ticks, 33999..33999.
+04/06 15:48:18 531.312500 UNEXPECTED LONG FRAME DETECTED: 25.55ms elapsed, 0.05ms sim time, 1 ticks, 34004..34004.
+04/06 15:48:18 531.390625 UNEXPECTED LONG FRAME DETECTED: 24.29ms elapsed, 0.08ms sim time, 1 ticks, 34009..34009.
+04/06 15:48:18 531.437500 UNEXPECTED LONG FRAME DETECTED: 19.36ms elapsed, 0.05ms sim time, 1 ticks, 34012..34012.
+04/06 15:48:18 531.484375 UNEXPECTED LONG FRAME DETECTED: 19.58ms elapsed, 0.05ms sim time, 1 ticks, 34015..34015.
+04/06 15:48:18 531.562500 UNEXPECTED LONG FRAME DETECTED: 22.10ms elapsed, 0.07ms sim time, 1 ticks, 34020..34020.
+04/06 15:48:19 531.687500 UNEXPECTED LONG FRAME DETECTED: 30.47ms elapsed, 0.07ms sim time, 1 ticks, 34028..34028.
+04/06 15:48:19 531.765625 UNEXPECTED LONG FRAME DETECTED: 235.13ms elapsed, 0.05ms sim time, 1 ticks, 34033..34033.
+04/06 15:48:19 531.890625 UNEXPECTED LONG FRAME DETECTED: 25.63ms elapsed, 0.08ms sim time, 1 ticks, 34041..34041.
+04/06 15:48:19 531.984375 UNEXPECTED LONG FRAME DETECTED: 27.14ms elapsed, 0.07ms sim time, 1 ticks, 34047..34047.
+04/06 15:48:19 532.093750 UNEXPECTED LONG FRAME DETECTED: 21.14ms elapsed, 0.07ms sim time, 1 ticks, 34054..34054.
+04/06 15:48:19 532.343750 UNEXPECTED LONG FRAME DETECTED: 22.10ms elapsed, 0.12ms sim time, 1 ticks, 34070..34070.
+04/06 15:48:20 532.500000 UNEXPECTED LONG FRAME DETECTED: 47.24ms elapsed, 0.05ms sim time, 1 ticks, 34080..34080.
+04/06 15:48:20 532.546875 UNEXPECTED LONG FRAME DETECTED: 95.25ms elapsed, 0.11ms sim time, 3 ticks, 34081..34083.
+04/06 15:48:20 532.640625 UNEXPECTED LONG FRAME DETECTED: 225.14ms elapsed, 0.10ms sim time, 6 ticks, 34084..34089.
+04/06 15:48:20 532.734375 UNEXPECTED LONG FRAME DETECTED: 105.58ms elapsed, 0.15ms sim time, 6 ticks, 34090..34095.
+04/06 15:48:20 532.843750 UNEXPECTED LONG FRAME DETECTED: 162.97ms elapsed, 0.42ms sim time, 7 ticks, 34096..34102.
+04/06 15:48:20 532.937500 UNEXPECTED LONG FRAME DETECTED: 38.97ms elapsed, 0.12ms sim time, 6 ticks, 34103..34108.
+04/06 15:48:20 533.031250 UNEXPECTED LONG FRAME DETECTED: 60.30ms elapsed, 0.00ms sim time, 0 ticks, 34114..34114.
+04/06 15:48:20 533.203125 UNEXPECTED LONG FRAME DETECTED: 19.78ms elapsed, 0.00ms sim time, 0 ticks, 34125..34125.
+04/06 15:48:21 533.312500 UNEXPECTED LONG FRAME DETECTED: 42.24ms elapsed, 0.05ms sim time, 1 ticks, 34132..34132.
+04/06 15:48:21 533.359375 UNEXPECTED LONG FRAME DETECTED: 22.98ms elapsed, 0.10ms sim time, 3 ticks, 34133..34135.
+04/06 15:48:21 533.390625 UNEXPECTED LONG FRAME DETECTED: 20.45ms elapsed, 0.06ms sim time, 1 ticks, 34137..34137.
+04/06 15:48:21 533.500000 UNEXPECTED LONG FRAME DETECTED: 24.80ms elapsed, 0.07ms sim time, 1 ticks, 34144..34144.
+04/06 15:48:21 533.593750 UNEXPECTED LONG FRAME DETECTED: 54.89ms elapsed, 0.13ms sim time, 1 ticks, 34150..34150.
+04/06 15:48:21 533.656250 UNEXPECTED LONG FRAME DETECTED: 27.45ms elapsed, 0.15ms sim time, 1 ticks, 34154..34154.
+04/06 15:48:21 533.703125 UNEXPECTED LONG FRAME DETECTED: 24.76ms elapsed, 0.80ms sim time, 1 ticks, 34157..34157.
+04/06 15:48:21 533.750000 UNEXPECTED LONG FRAME DETECTED: 20.12ms elapsed, 0.07ms sim time, 1 ticks, 34160..34160.
+04/06 15:48:21 533.828125 UNEXPECTED LONG FRAME DETECTED: 22.13ms elapsed, 0.10ms sim time, 1 ticks, 34165..34165.
+04/06 15:48:21 533.953125 UNEXPECTED LONG FRAME DETECTED: 25.64ms elapsed, 0.24ms sim time, 1 ticks, 34173..34173.
+04/06 15:48:21 533.984375 UNEXPECTED LONG FRAME DETECTED: 19.39ms elapsed, 0.33ms sim time, 2 ticks, 34174..34175.
+04/06 15:48:21 534.046875 UNEXPECTED LONG FRAME DETECTED: 24.07ms elapsed, 0.06ms sim time, 1 ticks, 34179..34179.
+04/06 15:48:21 534.125000 UNEXPECTED LONG FRAME DETECTED: 32.77ms elapsed, 0.06ms sim time, 1 ticks, 34184..34184.
+04/06 15:48:21 534.171875 UNEXPECTED LONG FRAME DETECTED: 21.64ms elapsed, 0.07ms sim time, 1 ticks, 34187..34187.
+04/06 15:48:21 534.234375 UNEXPECTED LONG FRAME DETECTED: 41.74ms elapsed, 0.09ms sim time, 1 ticks, 34191..34191.
+04/06 15:48:22 534.312500 UNEXPECTED LONG FRAME DETECTED: 33.09ms elapsed, 0.00ms sim time, 0 ticks, 34196..34196.
+04/06 15:48:22 534.468750 UNEXPECTED LONG FRAME DETECTED: 28.85ms elapsed, 0.07ms sim time, 1 ticks, 34206..34206.
+04/06 15:48:22 534.500000 UNEXPECTED LONG FRAME DETECTED: 20.40ms elapsed, 0.08ms sim time, 1 ticks, 34208..34208.
+04/06 15:48:22 534.531250 UNEXPECTED LONG FRAME DETECTED: 22.70ms elapsed, 0.00ms sim time, 0 ticks, 34210..34210.
+04/06 15:48:22 534.578125 UNEXPECTED LONG FRAME DETECTED: 34.77ms elapsed, 0.02ms sim time, 1 ticks, 34213..34213.
+04/06 15:48:22 534.609375 UNEXPECTED LONG FRAME DETECTED: 19.81ms elapsed, 0.20ms sim time, 2 ticks, 34214..34215.
+04/06 15:48:22 534.656250 UNEXPECTED LONG FRAME DETECTED: 25.14ms elapsed, 0.00ms sim time, 0 ticks, 34218..34218.
+04/06 15:48:22 534.703125 UNEXPECTED LONG FRAME DETECTED: 23.27ms elapsed, 0.06ms sim time, 1 ticks, 34221..34221.
+04/06 15:48:22 534.781250 UNEXPECTED LONG FRAME DETECTED: 21.09ms elapsed, 0.06ms sim time, 1 ticks, 34226..34226.
+04/06 15:48:22 534.812500 UNEXPECTED LONG FRAME DETECTED: 35.92ms elapsed, 0.08ms sim time, 2 ticks, 34227..34228.
+04/06 15:48:22 534.859375 UNEXPECTED LONG FRAME DETECTED: 34.65ms elapsed, 0.10ms sim time, 1 ticks, 34231..34231.
+04/06 15:48:22 535.046875 UNEXPECTED LONG FRAME DETECTED: 22.98ms elapsed, 0.06ms sim time, 1 ticks, 34243..34243.
+04/06 15:48:22 535.156250 UNEXPECTED LONG FRAME DETECTED: 26.25ms elapsed, 0.07ms sim time, 1 ticks, 34250..34250.
+04/06 15:48:22 535.203125 UNEXPECTED LONG FRAME DETECTED: 27.02ms elapsed, 0.06ms sim time, 1 ticks, 34253..34253.
+04/06 15:48:22 535.250000 UNEXPECTED LONG FRAME DETECTED: 29.95ms elapsed, 0.06ms sim time, 1 ticks, 34256..34256.
+04/06 15:48:23 535.281250 UNEXPECTED LONG FRAME DETECTED: 21.42ms elapsed, 0.06ms sim time, 1 ticks, 34258..34258.
+04/06 15:48:23 535.421875 UNEXPECTED LONG FRAME DETECTED: 54.80ms elapsed, 0.00ms sim time, 0 ticks, 34267..34267.
+04/06 15:48:23 535.531250 UNEXPECTED LONG FRAME DETECTED: 51.82ms elapsed, 0.10ms sim time, 1 ticks, 34274..34274.
+
+----------------------------------------------------
+
+--- SERVIDOR DESLIGADO EM 2026-04-06 15:55:55 ---
+04/06 15:55:25 Server is hibernating
+04/06 15:55:25 ResetGameConVarsToDefaults
+04/06 15:55:25 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+04/06 15:55:25 [Server]   ::ExecGameTypeCfg {
+04/06 15:55:25 [Server]     map {
+04/06 15:55:25 [Server]       mapname de_inferno
+04/06 15:55:25 [Server]     }
+04/06 15:55:25 [Server]     launchoptions {
+04/06 15:55:25 [Server]       levelname de_inferno
+04/06 15:55:25 [Server]       mode dedicated
+04/06 15:55:25 [Server]       loadmap int( 1 = 0x1 )
+04/06 15:55:25 [Server]       changelevel int( 0 = 0x0 )
+04/06 15:55:25 [Server]       map de_inferno
+04/06 15:55:25 [Server]       mapgroup 
+04/06 15:55:25 [Server]       requires_attr 
+04/06 15:55:25 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+04/06 15:55:25 [Server]       requires_attr_reward 
+04/06 15:55:25 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+04/06 15:55:25 [Server]       numSlots int( 20 = 0x14 )
+04/06 15:55:25 [Server]       c_game_type int( 0 = 0x0 )
+04/06 15:55:25 [Server]       c_game_mode int( 0 = 0x0 )
+04/06 15:55:25 [Server]       default_game_type int( 0 = 0x0 )
+04/06 15:55:25 [Server]       default_game_mode int( 0 = 0x0 )
+04/06 15:55:25 [Server]       ct_arms models/weapons/ct_arms_sas.vmdl
+04/06 15:55:25 [Server]       t_arms models/weapons/t_arms_separatist.vmdl
+04/06 15:55:25 [Server]       ct_models {
+04/06 15:55:25 [Server]          ctm_sas
+04/06 15:55:25 [Server]          ctm_sas_variantA
+04/06 15:55:25 [Server]          ctm_sas_variantB
+04/06 15:55:25 [Server]          ctm_sas_variantC
+04/06 15:55:25 [Server]          ctm_sas_variantD
+04/06 15:55:25 [Server]       }
+04/06 15:55:25 [Server]       t_models {
+04/06 15:55:25 [Server]          tm_separatist
+04/06 15:55:25 [Server]          tm_separatist_variantA
+04/06 15:55:25 [Server]          tm_separatist_variantB
+04/06 15:55:25 [Server]          tm_separatist_variantC
+04/06 15:55:25 [Server]          tm_separatist_variantD
+04/06 15:55:25 [Server]       }
+04/06 15:55:25 [Server]     }
+04/06 15:55:25 [Server]   }
+04/06 15:55:25 [Server] SV:  Dropped client 'Astral ã' from server(5): NETWORK_DISCONNECT_OVERFLOW
+04/06 15:55:25 [Networking] NetChan Astral ã ProcessMessages tok 4309ms to process 325 messages.
+04/06 15:55:25 [NetSteamConn] CloseSteamNetConnection handle #2057764964 (userdata 0)
+04/06 15:55:25 [NetSteamConn] Disassociating NetChan Astral ã @  (unknown) from Steam Net Connection handle #2057764964 (userdata 0)
+04/06 15:55:25 [Networking] Summary of connection [#2057764964 UDP steamid:76561199806844693@26.43.61.19:60363 'Astral ã']:
+04/06 15:55:25 [Networking]     End-to-end connection: connected
+04/06 15:55:25 [Networking]         Current rates:
+04/06 15:55:25 [Networking]             Sent:   0.6 pkts/sec   0.0 K/sec
+04/06 15:55:25 [Networking]             Recv:  34.1 pkts/sec  10.0 K/sec
+04/06 15:55:25 [Networking]             Ping:0ms    Max latency variance: 221.0ms
+04/06 15:55:25 [Networking]             Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+04/06 15:55:25 [Networking]             Est avail bandwidth: 768.0KB/s  
+04/06 15:55:25 [Networking]             Bytes buffered: 0
+04/06 15:55:25 [Networking]         Lifetime stats:
+04/06 15:55:25 [Networking]             Totals
+04/06 15:55:25 [Networking]                 Sent:        234 pkts          78,688 bytes
+04/06 15:55:25 [Networking]                 Recv:      2,279 pkts         197,441 bytes
+04/06 15:55:25 [Networking]                 Recv w seq:      2,278 pkts
+04/06 15:55:25 [Networking]                 Dropped   :          0 pkts   0.00%
+04/06 15:55:25 [Networking]                 OutOfOrder:          0 pkts   0.00%
+04/06 15:55:25 [Networking]                 OOOFixed  :          0 pkts   0.00%
+04/06 15:55:25 [Networking]                 Duplicate :          0 pkts   0.00%
+04/06 15:55:25 [Networking]                 SeqLurch  :          0 pkts   0.00%
+04/06 15:55:25 [Networking]             Ping histogram: (100 total samples)
+04/06 15:55:25 [Networking]                      0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+04/06 15:55:25 [Networking]                        98        0        0        0        0        0        0        1        1
+04/06 15:55:25 [Networking]                     98.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     1.0%     1.0%
+04/06 15:55:25 [Networking]             Ping distribution:
+04/06 15:55:25 [Networking]                 5th   50th   75th   95th   98th
+04/06 15:55:25 [Networking]                 0ms    0ms    0ms    0ms    5ms
+04/06 15:55:25 [Networking]             Connection quality histogram: (6 measurement intervals)
+04/06 15:55:25 [Networking]                 perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+04/06 15:55:25 [Networking]                       6      0      0      0      0      0      0      0      0
+04/06 15:55:25 [Networking]                  100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+04/06 15:55:25 [Networking]             Connection quality distribution:
+04/06 15:55:25 [Networking]               50th  25th
+04/06 15:55:25 [Networking]               100%  100%
+04/06 15:55:25 [Networking]             Latency variance histogram: (2263 total measurements)
+04/06 15:55:25 [Networking]                       <1     1-2     2-5    5-10   10-20     >20
+04/06 15:55:25 [Networking]                     2062       4       4      12      98      83
+04/06 15:55:25 [Networking]                    91.1%    0.2%    0.2%    0.5%    4.3%    3.7%
+04/06 15:55:25 [Networking]         Rate stats received from remote host 17.6s ago:
+04/06 15:55:25 [Networking]             Sent:  53.3 pkts/sec   2.4 K/sec
+04/06 15:55:25 [Networking]             Recv:   4.1 pkts/sec   0.2 K/sec
+04/06 15:55:25 [Networking]             Ping:0ms    Max latency variance: 0.2ms
+04/06 15:55:25 [Networking]             Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+04/06 15:55:25 [Networking]             Bytes buffered: 0
+04/06 15:55:25 [Networking]         No lifetime stats received from remote host
+04/06 15:55:25 [Networking]     
+04/06 15:55:25 [SteamNetSockets] [#2057764964 UDP steamid:76561199806844693@26.43.61.19:60363 'Astral ã'] closed by app, linger requested but not needed (2005) NETWORK_DISCONNECT_OVERFLOW
+04/06 15:55:25 [NetSteamConn] Removing Steam Net Connection for 26.43.61.19:60363, handle #2057764964
+04/06 15:55:25 124.281250 Long frame (client_disconnected): 7935.54ms elapsed, 7925.84ms sim time, 7 ticks, 7948..7954.
+04/06 15:55:26 124.843750 UNEXPECTED LONG FRAME DETECTED: 59.71ms elapsed, 59.38ms sim time, 1 ticks, 7990..7990.  (Last amnesty was 'client_disconnected', 0.08s ago)
+04/06 15:55:26 125.500000 UNEXPECTED LONG FRAME DETECTED: 20.62ms elapsed, 0.05ms sim time, 1 ticks, 8032..8032.  (Last amnesty was 'client_disconnected', 0.69s ago)
+04/06 15:55:30 129.546875 UNEXPECTED LONG FRAME DETECTED: 44.26ms elapsed, 0.12ms sim time, 1 ticks, 8291..8291.  (Last amnesty was 'client_disconnected', 4.76s ago)
+04/06 15:55:48 147.000000 UNEXPECTED LONG FRAME DETECTED: 162.46ms elapsed, 0.05ms sim time, 1 ticks, 9408..9408.
+04/06 15:55:48 147.109375 UNEXPECTED LONG FRAME DETECTED: 21.28ms elapsed, 0.05ms sim time, 1 ticks, 9415..9415.
+04/06 15:55:53 152.296875 UNEXPECTED LONG FRAME DETECTED: 60.47ms elapsed, 0.05ms sim time, 1 ticks, 9747..9747.
+04/06 15:55:54 152.890625 UNEXPECTED LONG FRAME DETECTED: 19.95ms elapsed, 0.04ms sim time, 1 ticks, 9785..9785.
+
+----------------------------------------------------

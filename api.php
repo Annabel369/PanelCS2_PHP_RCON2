@@ -114,11 +114,22 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             $response = callPythonAgent('/server_status', 'GET');
             if ($response['success']) {
                 $success = true;
-                $status = ($response['is_running'] ?? false)
-                    ? "<span style='color: lime;'>✔ Rodando</span>"
-                    : "<span style='color: red;'>✘ Parado</span>";
-                $ram_usage = $response['ram_usage'] ?? 'N/A';
-                $response_output = "📊 <strong>Status do Servidor:</strong><br>• {$status}<br>• Uso de RAM: {$ram_usage}";
+                $status_text = $response['status'] ?? 'Desconhecido';
+                $is_running = $response['is_running'] ?? false;
+                $status_color = $is_running ? 'lime' : 'red';
+                
+                if ($status_text === 'Atualizando') $status_color = 'gold';
+
+                $ram = $response['ram_usage'] ?? '0 MB';
+                $cpu = $response['cpu_usage'] ?? '0%';
+                $ver_local = $response['local_version'] ?? 'N/A';
+                $ver_latest = $response['latest_version'] ?? 'N/A';
+                $has_update = ($response['update_available'] ?? false) ? " <span style='color:orange; font-weight:bold;'>[UPDATE DISPONÍVEL!]</span>" : "";
+
+                $response_output = "📊 <strong>Status em Tempo Real:</strong><br>";
+                $response_output .= "• Estado: <span style='color:{$status_color}; font-weight:bold;'>{$status_text}</span>{$has_update}<br>";
+                $response_output .= "• Recurso: RAM: {$ram} | CPU: {$cpu}<br>";
+                $response_output .= "• Versão: Build {$ver_local} (Steam: {$ver_latest})";
             } else {
                 $response_output = "❌ <span style='color: red;'>Erro ao obter status: " . ($response['error'] ?? 'desconhecido') . "</span>";
             }
@@ -128,7 +139,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             $response = callPythonAgent('/update_server', 'POST');
             $success = $response['success'];
             if ($success) {
-                $response_output = "✅ <strong>Atualização concluída:</strong><br><pre style='color: #ccc; background: #111; padding: 10px; border-radius: 5px;'>" . htmlspecialchars(implode("\n", $response['output'])) . "</pre>";
+                $response_output = "🚀 <span style='color: gold;'><strong>Processo de atualização iniciado!</strong></span><br>O servidor está sendo validado pela SteamCMD em segundo plano. Acompanhe o progresso no log abaixo.";
             } else {
                 $response_output = "❌ <span style='color: red;'>Erro na atualização: " . htmlspecialchars($response['error'] ?? 'desconhecido') . "</span>";
             }
