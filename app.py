@@ -19,13 +19,21 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 app = Flask(__name__)
 
 def find_cs2_process():
-    for proc in psutil.process_iter(['pid', 'name']):
-        try:
-            if proc.info['name'] and 'cs2.exe' in proc.info['name'].lower():
-                logging.info(f"Processo CS2 encontrado: PID {proc.info['pid']}")
-                return proc
-        except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):
-            continue
+    """Busca o processo cs2.exe dentro da pasta do servidor."""
+    try:
+        server_dir_normalized = os.path.normpath(CS2_SERVER_DIR).lower()
+        for proc in psutil.process_iter(['pid', 'name', 'exe']):
+            try:
+                if proc.info['name'] and 'cs2.exe' in proc.info['name'].lower():
+                    exe_path = proc.info.get('exe')
+                    if exe_path:
+                        exe_path_normalized = os.path.normpath(exe_path).lower()
+                        if server_dir_normalized in exe_path_normalized:
+                            return proc
+            except (psutil.NoSuchProcess, psutil.AccessDenied, psutil.ZombieProcess):
+                continue
+    except Exception as e:
+        logging.error(f"Erro ao buscar processo: {e}")
     return None
 
 @app.route('/start_server', methods=['POST'])
