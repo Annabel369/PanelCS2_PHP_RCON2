@@ -156,7 +156,14 @@ class ServerMonitor(threading.Thread):
                 with open(OFFLINE_LOG_PATH, 'a', encoding='utf-8') as f:
                     f.write(f"\n--- SERVIDOR DESLIGADO EM {time.strftime('%Y-%m-%d %H:%M:%S')} ---\n")
                     f.writelines(last_lines)
-                    f.write("\n----------------------------------------------------\n")
+                    f.write("\n----------------------------------------------------")
+                    f.write(f"\n( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  {time.strftime('%Y-%m-%d %H:%M:%S')} ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )")
+                    f.write("\n▬▬▬.◙.▬▬▬")
+                    f.write("\n═▂▄▄▓▄▄▂")
+                    f.write("\n◢◤ █▀🐒▀████▄▄▄▄◢◤")
+                    f.write("\n█▄ █ー ███▀▀▀▀▀▀▀╬")
+                    f.write("\n◥█████◤")
+                    f.write("\n══╩══╩═")
             except Exception as e:
                 logging.error(f"Erro ao capturar log de desligamento: {e}")
 
@@ -236,30 +243,48 @@ def server_status():
 
 @app.route('/update_server', methods=['POST'])
 def update_server():
-    if agente_status["is_running"]:
-        return jsonify({'success': False, 'error': 'Pare o servidor antes de atualizar.'}), 400
+    # 1. Segurança: Usamos o método do monitor para checar se o processo existe
+    if monitor.find_cs2_process():
+        return jsonify({'success': False, 'error': 'O servidor está rodando. Desligue-o antes de atualizar.'}), 400
 
     def run_update():
         global agente_status
         agente_status["estado"] = 2
-        write_agent_log("Iniciando SteamCMD (Atualização/Validação)...")
-        
-        steamcmd_command = [
-            STEAMCMD_PATH,
-            '+force_install_dir', STEAMCMD_INSTALL_DIR,
-            '+login', 'anonymous',
-            '+app_update', STEAM_APP_ID, 'validate',
-            '+quit'
-        ]
         
         try:
-            if os.path.exists(STEAMCMD_CONSOLE_LOG):
-                open(STEAMCMD_CONSOLE_LOG, 'w').close()
-
-            subprocess.run(" ".join(steamcmd_command), shell=True)
+            # --- PASSO 1: STEAMCMD ---
+            write_agent_log("Iniciando SteamCMD (Atualização/Validação)...")
+            steamcmd_command = [
+                STEAMCMD_PATH,
+                '+force_install_dir', STEAMCMD_INSTALL_DIR,
+                '+login', 'anonymous',
+                '+app_update', STEAM_APP_ID, 'validate',
+                '+quit'
+            ]
             
-            # --- LOGICA INTELIGENTE PARA O METAMOD ---
-            write_agent_log("SteamCMD finalizado. Verificando Metamod...")
+            # Limpa o log de atualização para o PHP ler do zero
+            if os.path.exists(OFFLINE_LOG_PATH):
+                open(OFFLINE_LOG_PATH, 'w').close()
+            
+            # Executa o SteamCMD e captura a saída para o log em tempo real
+            process = subprocess.Popen(
+                " ".join(steamcmd_command),
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                shell=True
+            )
+
+            while True:
+                line = process.stdout.readline()
+                if not line and process.poll() is not None:
+                    break
+                if line:
+                    decoded = line.decode('latin1', errors='replace').strip()
+                    if decoded:
+                        write_agent_log(f"SteamCMD: {decoded}")
+
+            # --- PASSO 2: METAMOD ---
+            write_agent_log("Verificando Metamod no gameinfo.gi...")
             gameinfo_path = os.path.join(STEAMCMD_INSTALL_DIR, 'game', 'csgo', 'gameinfo.gi')
             metamod_entry = "Game\tcsgo/addons/metamod" 
 
@@ -267,10 +292,8 @@ def update_server():
                 with open(gameinfo_path, 'r', encoding='utf-8') as f:
                     content = f.readlines()
 
-                ja_tem_metamod = any(metamod_entry in line for line in content)
-
-                if not ja_tem_metamod:
-                    write_agent_log("Injetando Metamod no gameinfo.gi...")
+                if not any(metamod_entry in line for line in content):
+                    write_agent_log("Injetando Metamod...")
                     new_content = []
                     added = False
                     for line in content:
@@ -279,24 +302,70 @@ def update_server():
                             new_content.append(f"\t\t\t{metamod_entry}\n")
                             added = True
                     
-                    if added:
-                        with open(gameinfo_path, 'w', encoding='utf-8') as f:
-                            f.writelines(new_content)
-                        write_agent_log("Metamod configurado com sucesso!")
-                    else:
-                        write_agent_log("ERRO: Não foi possível injetar o Metamod.")
+                    with open(gameinfo_path, 'w', encoding='utf-8') as f:
+                        f.writelines(new_content)
+                    write_agent_log("Metamod configurado.")
                 else:
-                    write_agent_log("Metamod já estava presente. Nada a fazer.")
+                    write_agent_log("Metamod já está presente.")
 
-            write_agent_log("=== PROCESSO CONCLUÍDO COM SUCESSO ===")
-            agente_status["estado"] = 0
-            agente_status["last_check"] = 0 
+            # --- PASSO 3: SERVER.CFG (RCON & CONFIGS) ---
+            write_agent_log("Validando server.cfg e RCON...")
+            cfg_path = os.path.join(STEAMCMD_INSTALL_DIR, 'game', 'csgo', 'cfg', 'server.cfg')
+            
+            default_cfg = f"""// Auto-generated by Agent
+hostname "[CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED"
+sv_lan "0"
+sv_region "2"
+rcon_password "{RCON_PASSWORD}"
+rcon_port 27018
+sv_maxrate "0"
+sv_minrate "0"
+sv_parallel_sendsnapshot "1"
+sv_clockcorrection_msecs "15"
+sv_hibernate_when_empty "0"
+mp_endmatch_votenextmap "1"
+mp_match_end_changelevel "1"
+mp_match_end_restart "0"
+bot_quota "0"
+mp_autoteambalance "true"
+mp_humanteam "any"
+mp_limitteams "2"
+sv_alltalk "1"
+sv_talk_enemy_dead "0"
+sv_talk_enemy_living "0"
+"""
+            
+            reparar_cfg = True
+            if os.path.exists(cfg_path):
+                with open(cfg_path, 'r', encoding='utf-8') as f:
+                    current_content = f.read()
+                    if f'rcon_password "{RCON_PASSWORD}"' in current_content:
+                        reparar_cfg = False
+            
+            if reparar_cfg:
+                with open(cfg_path, 'w', encoding='utf-8') as f:
+                    f.write(default_cfg)
+                write_agent_log("server.cfg reparado/atualizado.")
+            else:
+                write_agent_log("server.cfg já contém a RCON correta.")
+
+            write_agent_log("=== ATUALIZAÇÃO CONCLUÍDA COM SUCESSO ===")
+            agente_status["estado"] = 0 
+            agente_status["last_check"] = 0 # Força o monitor a checar a nova versão buildid
+
         except Exception as e:
-            logging.error(f"Erro na atualização: {e}")
-            agente_status["estado"] = 3
+            error_msg = f"ERRO CRÍTICO NA ATUALIZAÇÃO: {str(e)}"
+            logging.error(error_msg)
+            write_agent_log(error_msg)
+            agente_status["estado"] = 3 
 
-    threading.Thread(target=run_update).start()
-    return jsonify({'success': True, 'message': 'Processo de atualização iniciado em segundo plano.'})
+    # Inicia a thread
+    threading.Thread(target=run_update, daemon=True).start()
+    
+    return jsonify({
+        'success': True, 
+        'message': 'Processo de atualização iniciado em segundo plano.'
+    })
 
 @app.route('/console_log', methods=['GET'])
 def console_log():
@@ -311,12 +380,29 @@ def console_log():
         log_path = OFFLINE_LOG_PATH
 
     try:
-        if os.path.exists(log_path):
-            with open(log_path, 'r', encoding='latin1', errors='replace') as f:
-                lines = f.readlines()
-                log_lines = [l.strip() for l in lines[-50:]]
+        if agente_status["estado"] == 0:
+            # Em vez de carregar o texto gigante e quebrar o desenho da view, apenas retorna que está off.
+            # O log_path real continuará recebendo o backup nos bastidores pela captura de finalização.
+            log_lines = [
+                "",
+                "              [ SERVIDOR OFFLINE ]",
+                "   Os detalhes do último log de desligamento",
+                "   foram salvos na raiz do agente em off_log.txt",
+                "   ▬▬▬.◙.▬▬▬",
+                "   ═▂▄▄▓▄▄▂",
+                "   ◢◤ █▀🐒▀████▄▄▄▄◢◤",
+                "   █▄ █ー ███▀▀▀▀▀▀▀╬",
+                "   ◥█████◤",
+                "   ══╩══╩═",
+                ""
+            ]
         else:
-            log_lines = [f"--- Arquivo de log não encontrado em: {log_path} ---"]
+            if os.path.exists(log_path):
+                with open(log_path, 'r', encoding='latin1', errors='replace') as f:
+                    lines = f.readlines()
+                    log_lines = [l.strip() for l in lines[-50:]]
+            else:
+                log_lines = [f"--- Arquivo de log não encontrado em: {log_path} ---"]
             
         return jsonify({
             'success': True,
