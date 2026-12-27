@@ -17,7 +17,7 @@ public class AdminSystem : BasePlugin
     public override string ModuleVersion => "1.0.2";
     public override string ModuleAuthor => "Antigravity";
 
-    private string _dbConnStr = "Server=localhost;Database=mariusbd;Uid=root;Pwd=0073007;";
+    private string _dbConnStr = "Server=localhost;Database=mariusbd;Uid=root;Pwd=SUA_SENHA_AQUI;";
 
     public override void Load(bool hotReload)
     {
